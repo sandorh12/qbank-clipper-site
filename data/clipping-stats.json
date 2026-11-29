@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-28T20:58:25-05:00",
+  "updated_at": "2026-11-28T22:02:30-05:00",
   "totals": {
-    "views": 9376,
+    "views": 9403,
     "watch_time_hours": 9.62,
-    "clips": 80
+    "clips": 81
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 8420,
+      "views": 8429,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,9 +18,9 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 956,
-      "clips": 19,
-      "posts": 31,
+      "views": 974,
+      "clips": 20,
+      "posts": 32,
       "url": "https://x.com/SandorH0",
       "top_clips": [
         {
@@ -36,17 +36,17 @@
         {
           "title": "Jason: OpenAI \"YOLO'd\" thousands of agents with almost no guardrails.",
           "url": "https://x.com/i/status/2125998013491376474",
-          "views": 49
+          "views": 51
         },
         {
           "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
           "url": "https://x.com/i/status/2126043320153497857",
-          "views": 49
+          "views": 51
         },
         {
           "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
           "url": "https://x.com/i/status/2126088615348646062",
-          "views": 49
+          "views": 51
         }
       ]
     }
@@ -55,7 +55,7 @@
     {
       "title": "Chat is in shambles over HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 2337,
+      "views": 2344,
       "url": "https://www.youtube.com/shorts/uYaf0KXn5QQ"
     },
     {
