@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T11:01:23-05:00",
+  "updated_at": "2026-11-29T12:03:35-05:00",
   "totals": {
-    "views": 10321,
+    "views": 10323,
     "watch_time_hours": 9.62,
-    "clips": 81
+    "clips": 82
   },
   "platforms": {
     "youtube_shorts": {
@@ -18,9 +18,9 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1026,
-      "clips": 20,
-      "posts": 32,
+      "views": 1028,
+      "clips": 21,
+      "posts": 33,
       "url": "https://x.com/SandorH0",
       "top_clips": [
         {
