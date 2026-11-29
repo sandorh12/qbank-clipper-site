@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-28T22:02:30-05:00",
+  "updated_at": "2026-11-28T23:02:28-05:00",
   "totals": {
-    "views": 9403,
+    "views": 9464,
     "watch_time_hours": 9.62,
     "clips": 81
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 8429,
+      "views": 8468,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,7 +18,7 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 974,
+      "views": 996,
       "clips": 20,
       "posts": 32,
       "url": "https://x.com/SandorH0",
@@ -26,27 +26,27 @@
         {
           "title": "Kurtz calls it \"break or breach.\" The 30-day patch window is gone.",
           "url": "https://x.com/i/status/2125635625592164391",
-          "views": 63
+          "views": 64
         },
         {
           "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
           "url": "https://x.com/i/status/2125726225893314592",
-          "views": 55
+          "views": 56
         },
         {
           "title": "Jason: OpenAI \"YOLO'd\" thousands of agents with almost no guardrails.",
           "url": "https://x.com/i/status/2125998013491376474",
-          "views": 51
+          "views": 56
         },
         {
           "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
           "url": "https://x.com/i/status/2126043320153497857",
-          "views": 51
+          "views": 53
         },
         {
           "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
           "url": "https://x.com/i/status/2126088615348646062",
-          "views": 51
+          "views": 52
         }
       ]
     }
@@ -59,16 +59,16 @@
       "url": "https://www.youtube.com/shorts/uYaf0KXn5QQ"
     },
     {
+      "title": "\"HOW'S HE BOOKING IT?\" - HasanAbi 🎮",
+      "platform": "YouTube Shorts",
+      "views": 904,
+      "url": "https://www.youtube.com/shorts/zIX7QZilCtY"
+    },
+    {
       "title": "CohhCarnage at the gym 🎮",
       "platform": "YouTube Shorts",
       "views": 870,
       "url": "https://www.youtube.com/shorts/uAc9PbC8i_M"
-    },
-    {
-      "title": "\"HOW'S HE BOOKING IT?\" - HasanAbi 🎮",
-      "platform": "YouTube Shorts",
-      "views": 866,
-      "url": "https://www.youtube.com/shorts/zIX7QZilCtY"
     },
     {
       "title": "Chat is in shambles over YourRAGE 🎮",
@@ -83,11 +83,5 @@
       "url": "https://www.youtube.com/shorts/ElaMBDJwwjc"
     }
   ],
-  "campaigns": [
-    {
-      "name": "LACY GTA VI Marathon Pool",
-      "views": 1,
-      "clips": 1
-    }
-  ]
+  "campaigns": []
 }
