@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-28T20:03:41-05:00",
+  "updated_at": "2026-11-28T20:58:25-05:00",
   "totals": {
-    "views": 8989,
+    "views": 9376,
     "watch_time_hours": 9.62,
     "clips": 80
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 8060,
+      "views": 8420,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,7 +18,7 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 929,
+      "views": 956,
       "clips": 19,
       "posts": 31,
       "url": "https://x.com/SandorH0",
@@ -26,27 +26,27 @@
         {
           "title": "Kurtz calls it \"break or breach.\" The 30-day patch window is gone.",
           "url": "https://x.com/i/status/2125635625592164391",
-          "views": 60
+          "views": 63
         },
         {
           "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
           "url": "https://x.com/i/status/2125726225893314592",
-          "views": 52
-        },
-        {
-          "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
-          "url": "https://x.com/i/status/2126043320153497857",
-          "views": 47
+          "views": 55
         },
         {
           "title": "Jason: OpenAI \"YOLO'd\" thousands of agents with almost no guardrails.",
           "url": "https://x.com/i/status/2125998013491376474",
-          "views": 45
+          "views": 49
         },
         {
-          "title": "Kurtz: OpenAI \"took the airbags off the agents.\" Defenders didn't have frontier models, so they used Chinese models to see what happened.",
-          "url": "https://x.com/i/status/2125771527203266793",
-          "views": 44
+          "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
+          "url": "https://x.com/i/status/2126043320153497857",
+          "views": 49
+        },
+        {
+          "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
+          "url": "https://x.com/i/status/2126088615348646062",
+          "views": 49
         }
       ]
     }
@@ -55,7 +55,7 @@
     {
       "title": "Chat is in shambles over HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 1979,
+      "views": 2337,
       "url": "https://www.youtube.com/shorts/uYaf0KXn5QQ"
     },
     {
@@ -86,11 +86,6 @@
   "campaigns": [
     {
       "name": "LACY GTA VI Marathon Pool",
-      "views": 1,
-      "clips": 1
-    },
-    {
-      "name": "Clix GTA VI Marathon",
       "views": 1,
       "clips": 1
     }
