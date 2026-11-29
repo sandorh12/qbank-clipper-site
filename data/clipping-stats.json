@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T10:04:09-05:00",
+  "updated_at": "2026-11-29T11:01:23-05:00",
   "totals": {
-    "views": 10298,
+    "views": 10321,
     "watch_time_hours": 9.62,
     "clips": 81
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 9275,
+      "views": 9295,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,7 +18,7 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1023,
+      "views": 1026,
       "clips": 20,
       "posts": 32,
       "url": "https://x.com/SandorH0",
@@ -29,24 +29,24 @@
           "views": 65
         },
         {
+          "title": "Jason: OpenAI \"YOLO'd\" thousands of agents with almost no guardrails.",
+          "url": "https://x.com/i/status/2125998013491376474",
+          "views": 59
+        },
+        {
           "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
           "url": "https://x.com/i/status/2125726225893314592",
           "views": 58
         },
         {
-          "title": "Jason: OpenAI \"YOLO'd\" thousands of agents with almost no guardrails.",
-          "url": "https://x.com/i/status/2125998013491376474",
-          "views": 58
-        },
-        {
           "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
           "url": "https://x.com/i/status/2126043320153497857",
-          "views": 57
+          "views": 58
         },
         {
           "title": "Jason on the Anthropic IPO: \"Massive demand.",
           "url": "https://x.com/i/status/2126496298195095768",
-          "views": 57
+          "views": 58
         }
       ]
     }
@@ -61,13 +61,13 @@
     {
       "title": "\"HOW'S HE BOOKING IT?\" - HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 1007,
+      "views": 1018,
       "url": "https://www.youtube.com/shorts/zIX7QZilCtY"
     },
     {
       "title": "CohhCarnage at the gym 🎮",
       "platform": "YouTube Shorts",
-      "views": 870,
+      "views": 873,
       "url": "https://www.youtube.com/shorts/uAc9PbC8i_M"
     },
     {
