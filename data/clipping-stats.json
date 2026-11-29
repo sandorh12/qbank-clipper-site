@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T12:03:35-05:00",
+  "updated_at": "2026-11-29T13:01:56-05:00",
   "totals": {
-    "views": 10323,
+    "views": 10363,
     "watch_time_hours": 9.62,
     "clips": 82
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 9295,
+      "views": 9327,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,7 +18,7 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1028,
+      "views": 1036,
       "clips": 21,
       "posts": 33,
       "url": "https://x.com/SandorH0",
@@ -34,6 +34,11 @@
           "views": 59
         },
         {
+          "title": "Jason on the Anthropic IPO: \"Massive demand.",
+          "url": "https://x.com/i/status/2126496298195095768",
+          "views": 59
+        },
+        {
           "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
           "url": "https://x.com/i/status/2125726225893314592",
           "views": 58
@@ -41,11 +46,6 @@
         {
           "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
           "url": "https://x.com/i/status/2126043320153497857",
-          "views": 58
-        },
-        {
-          "title": "Jason on the Anthropic IPO: \"Massive demand.",
-          "url": "https://x.com/i/status/2126496298195095768",
           "views": 58
         }
       ]
@@ -55,13 +55,13 @@
     {
       "title": "Chat is in shambles over HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 2636,
+      "views": 2643,
       "url": "https://www.youtube.com/shorts/uYaf0KXn5QQ"
     },
     {
       "title": "\"HOW'S HE BOOKING IT?\" - HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 1018,
+      "views": 1020,
       "url": "https://www.youtube.com/shorts/zIX7QZilCtY"
     },
     {
