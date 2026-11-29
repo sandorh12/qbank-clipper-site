@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T15:01:22-05:00",
+  "updated_at": "2026-11-29T16:00:04-05:00",
   "totals": {
-    "views": 10389,
+    "views": 10410,
     "watch_time_hours": 13.82,
     "clips": 84
   },
@@ -18,7 +18,7 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1047,
+      "views": 1068,
       "clips": 23,
       "posts": 35,
       "url": "https://x.com/SandorH0",
@@ -29,13 +29,13 @@
           "views": 65
         },
         {
-          "title": "Jason: OpenAI \"YOLO'd\" thousands of agents with almost no guardrails.",
-          "url": "https://x.com/i/status/2125998013491376474",
-          "views": 59
-        },
-        {
           "title": "Jason on the Anthropic IPO: \"Massive demand.",
           "url": "https://x.com/i/status/2126496298195095768",
+          "views": 60
+        },
+        {
+          "title": "Jason: OpenAI \"YOLO'd\" thousands of agents with almost no guardrails.",
+          "url": "https://x.com/i/status/2125998013491376474",
           "views": 59
         },
         {
