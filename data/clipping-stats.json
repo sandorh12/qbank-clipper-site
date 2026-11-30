@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T20:00:40-05:00",
+  "updated_at": "2026-11-29T21:05:04-05:00",
   "totals": {
-    "views": 10740,
+    "views": 10794,
     "watch_time_hours": 13.82,
-    "clips": 85
+    "clips": 86
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 9652,
+      "views": 9700,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,9 +18,9 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1088,
-      "clips": 24,
-      "posts": 36,
+      "views": 1094,
+      "clips": 25,
+      "posts": 37,
       "url": "https://x.com/SandorH0",
       "top_clips": [
         {
@@ -39,13 +39,13 @@
           "views": 59
         },
         {
-          "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
-          "url": "https://x.com/i/status/2125726225893314592",
-          "views": 58
-        },
-        {
           "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
           "url": "https://x.com/i/status/2126043320153497857",
+          "views": 59
+        },
+        {
+          "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
+          "url": "https://x.com/i/status/2125726225893314592",
           "views": 58
         }
       ]
