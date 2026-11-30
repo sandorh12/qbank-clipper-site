@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T22:04:02-05:00",
+  "updated_at": "2026-11-29T23:01:59-05:00",
   "totals": {
-    "views": 10964,
+    "views": 11083,
     "watch_time_hours": 13.82,
     "clips": 86
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 9838,
+      "views": 9930,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,7 +18,7 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1126,
+      "views": 1153,
       "clips": 25,
       "posts": 37,
       "url": "https://x.com/SandorH0",
@@ -26,12 +26,12 @@
         {
           "title": "Kurtz calls it \"break or breach.\" The 30-day patch window is gone.",
           "url": "https://x.com/i/status/2125635625592164391",
-          "views": 70
+          "views": 73
         },
         {
           "title": "Jason on the Anthropic IPO: \"Massive demand.",
           "url": "https://x.com/i/status/2126496298195095768",
-          "views": 64
+          "views": 66
         },
         {
           "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
@@ -41,12 +41,12 @@
         {
           "title": "Jason: OpenAI \"YOLO'd\" thousands of agents with almost no guardrails.",
           "url": "https://x.com/i/status/2125998013491376474",
-          "views": 59
+          "views": 61
         },
         {
-          "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
-          "url": "https://x.com/i/status/2126088615348646062",
-          "views": 59
+          "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
+          "url": "https://x.com/i/status/2125726225893314592",
+          "views": 60
         }
       ]
     }
