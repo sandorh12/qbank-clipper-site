@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T23:06:09-05:00",
+  "updated_at": "2026-12-01T06:59:10-05:00",
   "totals": {
-    "views": 11563,
+    "views": 11599,
     "watch_time_hours": 21.58,
     "clips": 91
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 10206,
+      "views": 10216,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,7 +18,7 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1357,
+      "views": 1383,
       "clips": 30,
       "posts": 42,
       "url": "https://x.com/SandorH0",
@@ -29,19 +29,19 @@
           "views": 81
         },
         {
-          "title": "Jason on the Anthropic IPO: \"Massive demand.",
-          "url": "https://x.com/i/status/2126496298195095768",
-          "views": 70
-        },
-        {
           "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
           "url": "https://x.com/i/status/2126088615348646062",
-          "views": 69
+          "views": 72
+        },
+        {
+          "title": "Jason on the Anthropic IPO: \"Massive demand.",
+          "url": "https://x.com/i/status/2126496298195095768",
+          "views": 71
         },
         {
           "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
           "url": "https://x.com/i/status/2125726225893314592",
-          "views": 68
+          "views": 69
         },
         {
           "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
@@ -55,13 +55,13 @@
     {
       "title": "Chat is in shambles over HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 2689,
+      "views": 2690,
       "url": "https://www.youtube.com/shorts/uYaf0KXn5QQ"
     },
     {
       "title": "\"HOW'S HE BOOKING IT?\" - HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 1065,
+      "views": 1071,
       "url": "https://www.youtube.com/shorts/zIX7QZilCtY"
     },
     {
