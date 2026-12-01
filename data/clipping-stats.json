@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T17:02:37-05:00",
+  "updated_at": "2026-12-01T18:06:56-05:00",
   "totals": {
-    "views": 11788,
-    "watch_time_hours": 23.13,
-    "clips": 94
+    "views": 11823,
+    "watch_time_hours": 23.12,
+    "clips": 96
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 10229,
+      "views": 10237,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,15 +18,15 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1559,
-      "clips": 33,
-      "posts": 47,
+      "views": 1586,
+      "clips": 35,
+      "posts": 49,
       "url": "https://x.com/SandorH0",
       "top_clips": [
         {
           "title": "Nvidia staff are petitioning to bring Jensen back.",
           "url": "https://x.com/i/status/2126858686425682351",
-          "views": 86
+          "views": 87
         },
         {
           "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
@@ -41,7 +41,7 @@
         {
           "title": "Jason on the Anthropic IPO: \"Massive demand.",
           "url": "https://x.com/i/status/2126496298195095768",
-          "views": 76
+          "views": 77
         },
         {
           "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
@@ -55,7 +55,7 @@
     {
       "title": "Chat is in shambles over HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 2700,
+      "views": 2708,
       "url": "https://www.youtube.com/shorts/uYaf0KXn5QQ"
     },
     {
