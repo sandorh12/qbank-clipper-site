@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T12:00:54-05:00",
+  "updated_at": "2026-12-01T13:01:44-05:00",
   "totals": {
-    "views": 11642,
+    "views": 11669,
     "watch_time_hours": 21.58,
-    "clips": 91
+    "clips": 92
   },
   "platforms": {
     "youtube_shorts": {
@@ -18,9 +18,9 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1423,
-      "clips": 30,
-      "posts": 44,
+      "views": 1450,
+      "clips": 31,
+      "posts": 45,
       "url": "https://x.com/SandorH0",
       "top_clips": [
         {
@@ -34,13 +34,13 @@
           "views": 75
         },
         {
-          "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
-          "url": "https://x.com/i/status/2125726225893314592",
-          "views": 73
-        },
-        {
           "title": "Nvidia staff are petitioning to bring Jensen back.",
           "url": "https://x.com/i/status/2126858686425682351",
+          "views": 74
+        },
+        {
+          "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
+          "url": "https://x.com/i/status/2125726225893314592",
           "views": 73
         },
         {
