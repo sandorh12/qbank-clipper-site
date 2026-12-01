@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T08:01:44-05:00",
+  "updated_at": "2026-12-01T09:02:35-05:00",
   "totals": {
-    "views": 11603,
+    "views": 11606,
     "watch_time_hours": 21.58,
     "clips": 91
   },
@@ -18,7 +18,7 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1387,
+      "views": 1390,
       "clips": 30,
       "posts": 42,
       "url": "https://x.com/SandorH0",
@@ -34,14 +34,14 @@
           "views": 72
         },
         {
-          "title": "Jason on the Anthropic IPO: \"Massive demand.",
-          "url": "https://x.com/i/status/2126496298195095768",
+          "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
+          "url": "https://x.com/i/status/2125726225893314592",
           "views": 71
         },
         {
-          "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
-          "url": "https://x.com/i/status/2125726225893314592",
-          "views": 70
+          "title": "Jason on the Anthropic IPO: \"Massive demand.",
+          "url": "https://x.com/i/status/2126496298195095768",
+          "views": 71
         },
         {
           "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
