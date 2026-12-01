@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T18:04:23-05:00",
+  "updated_at": "2026-11-30T19:02:57-05:00",
   "totals": {
-    "views": 11495,
+    "views": 11519,
     "watch_time_hours": 21.58,
     "clips": 90
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 10188,
+      "views": 10203,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,7 +18,7 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1307,
+      "views": 1316,
       "clips": 29,
       "posts": 41,
       "url": "https://x.com/SandorH0",
@@ -31,7 +31,7 @@
         {
           "title": "Jason on the Anthropic IPO: \"Massive demand.",
           "url": "https://x.com/i/status/2126496298195095768",
-          "views": 69
+          "views": 70
         },
         {
           "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
@@ -39,14 +39,14 @@
           "views": 68
         },
         {
-          "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
-          "url": "https://x.com/i/status/2126088615348646062",
+          "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
+          "url": "https://x.com/i/status/2126043320153497857",
           "views": 68
         },
         {
-          "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
-          "url": "https://x.com/i/status/2126043320153497857",
-          "views": 67
+          "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
+          "url": "https://x.com/i/status/2126088615348646062",
+          "views": 68
         }
       ]
     }
@@ -61,7 +61,7 @@
     {
       "title": "\"HOW'S HE BOOKING IT?\" - HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 1061,
+      "views": 1063,
       "url": "https://www.youtube.com/shorts/zIX7QZilCtY"
     },
     {
