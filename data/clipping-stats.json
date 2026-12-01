@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T13:58:42-05:00",
+  "updated_at": "2026-12-01T15:07:08-05:00",
   "totals": {
-    "views": 11706,
-    "watch_time_hours": 21.58,
-    "clips": 93
+    "views": 11750,
+    "watch_time_hours": 23.13,
+    "clips": 94
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 10219,
+      "views": 10226,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,11 +18,16 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1487,
-      "clips": 32,
-      "posts": 46,
+      "views": 1524,
+      "clips": 33,
+      "posts": 47,
       "url": "https://x.com/SandorH0",
       "top_clips": [
+        {
+          "title": "Nvidia staff are petitioning to bring Jensen back.",
+          "url": "https://x.com/i/status/2126858686425682351",
+          "views": 83
+        },
         {
           "title": "Kurtz calls it \"break or breach.\" The 30-day patch window is gone.",
           "url": "https://x.com/i/status/2125635625592164391",
@@ -31,17 +36,12 @@
         {
           "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
           "url": "https://x.com/i/status/2126088615348646062",
-          "views": 79
-        },
-        {
-          "title": "Nvidia staff are petitioning to bring Jensen back.",
-          "url": "https://x.com/i/status/2126858686425682351",
-          "views": 79
+          "views": 80
         },
         {
           "title": "Jason on the Anthropic IPO: \"Massive demand.",
           "url": "https://x.com/i/status/2126496298195095768",
-          "views": 74
+          "views": 75
         },
         {
           "title": "Kurtz: attackers steal your session token — the \"trust this computer\" pass — and they're in your inbox for 30 days.",
@@ -55,7 +55,7 @@
     {
       "title": "Chat is in shambles over HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 2693,
+      "views": 2700,
       "url": "https://www.youtube.com/shorts/uYaf0KXn5QQ"
     },
     {
