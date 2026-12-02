@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T21:06:09-05:00",
+  "updated_at": "2026-12-01T22:03:23-05:00",
   "totals": {
-    "views": 12040,
+    "views": 12073,
     "watch_time_hours": 23.12,
-    "clips": 97
+    "clips": 98
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 10352,
+      "views": 10362,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,15 +18,15 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1688,
-      "clips": 36,
-      "posts": 50,
+      "views": 1711,
+      "clips": 37,
+      "posts": 51,
       "url": "https://x.com/SandorH0",
       "top_clips": [
         {
           "title": "Nvidia staff are petitioning to bring Jensen back.",
           "url": "https://x.com/i/status/2126858686425682351",
-          "views": 95
+          "views": 96
         },
         {
           "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
