@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T22:03:23-05:00",
+  "updated_at": "2026-12-01T23:07:15-05:00",
   "totals": {
-    "views": 12073,
+    "views": 11965,
     "watch_time_hours": 23.12,
-    "clips": 98
+    "clips": 99
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 10362,
+      "views": 10192,
       "clips": 50,
       "url": "https://www.youtube.com/@qbankclipz"
     },
@@ -18,35 +18,35 @@
       "note": "Instagram view counts are not available yet (insights permission pending), so they are not included in the totals."
     },
     "x": {
-      "views": 1711,
-      "clips": 37,
-      "posts": 51,
+      "views": 1773,
+      "clips": 38,
+      "posts": 52,
       "url": "https://x.com/SandorH0",
       "top_clips": [
         {
           "title": "Nvidia staff are petitioning to bring Jensen back.",
           "url": "https://x.com/i/status/2126858686425682351",
-          "views": 96
+          "views": 97
         },
         {
           "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
           "url": "https://x.com/i/status/2126088615348646062",
-          "views": 84
+          "views": 85
         },
         {
           "title": "Kurtz calls it \"break or breach.\" The 30-day patch window is gone.",
           "url": "https://x.com/i/status/2125635625592164391",
-          "views": 82
+          "views": 84
         },
         {
           "title": "Jason on the Anthropic IPO: \"Massive demand.",
           "url": "https://x.com/i/status/2126496298195095768",
-          "views": 80
+          "views": 81
         },
         {
           "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
           "url": "https://x.com/i/status/2126043320153497857",
-          "views": 75
+          "views": 76
         }
       ]
     }
@@ -55,7 +55,7 @@
     {
       "title": "Chat is in shambles over HasanAbi 🎮",
       "platform": "YouTube Shorts",
-      "views": 2713,
+      "views": 2485,
       "url": "https://www.youtube.com/shorts/uYaf0KXn5QQ"
     },
     {
