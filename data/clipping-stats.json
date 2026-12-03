@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03T10:24:39-05:00",
+  "updated_at": "2026-12-03T12:07:37-05:00",
   "totals": {
-    "views": 20367,
+    "views": 20553,
     "watch_time_hours": 20.47,
-    "clips": 162
+    "clips": 163
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 4754,
+      "views": 4905,
       "clips": 13,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,35 +22,35 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 1699,
-      "clips": 49,
-      "posts": 49,
+      "views": 1734,
+      "clips": 50,
+      "posts": 50,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
         {
           "title": "Nvidia staff are petitioning to bring Jensen back.",
-          "url": "https://x.com/i/status/2126858686425682351",
+          "url": "https://x.com/SandorH0/status/2126858686425682351",
           "views": 99
         },
         {
           "title": "Kurtz: even with perfect code everywhere, \"you'd still have breaches.\" It's spy vs.",
-          "url": "https://x.com/i/status/2126088615348646062",
+          "url": "https://x.com/SandorH0/status/2126088615348646062",
           "views": 85
         },
         {
           "title": "Kurtz calls it \"break or breach.\" The 30-day patch window is gone.",
-          "url": "https://x.com/i/status/2125635625592164391",
+          "url": "https://x.com/SandorH0/status/2125635625592164391",
           "views": 84
         },
         {
           "title": "Jason on the Anthropic IPO: \"Massive demand.",
-          "url": "https://x.com/i/status/2126496298195095768",
+          "url": "https://x.com/SandorH0/status/2126496298195095768",
           "views": 81
         },
         {
           "title": "Jason: a $12k–$20k Mac can replace a 10-year-old top server and run AI locally.",
-          "url": "https://x.com/i/status/2126043320153497857",
+          "url": "https://x.com/SandorH0/status/2126043320153497857",
           "views": 76
         }
       ]
@@ -84,7 +84,7 @@
     {
       "title": "HasanAbi driving at night 🎮",
       "platform": "YouTube Shorts",
-      "views": 762,
+      "views": 816,
       "url": "https://www.youtube.com/shorts/oWPmPZWbli8"
     }
   ],
