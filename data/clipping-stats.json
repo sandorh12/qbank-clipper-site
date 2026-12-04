@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T23:04:41-05:00",
+  "updated_at": "2026-12-04T06:59:15-05:00",
   "totals": {
-    "views": 20824,
+    "views": 20906,
     "watch_time_hours": 20.47,
     "clips": 166
   },
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 4959,
+      "views": 4960,
       "clips": 13,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,12 +22,17 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 1951,
+      "views": 2032,
       "clips": 53,
       "posts": 53,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
+        {
+          "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
+          "url": "https://x.com/SandorH0/status/2128625409998672095",
+          "views": 101
+        },
         {
           "title": "Nvidia staff are petitioning to bring Jensen back.",
           "url": "https://x.com/SandorH0/status/2126858686425682351",
@@ -44,14 +49,9 @@
           "views": 84
         },
         {
-          "title": "Jason on the Anthropic IPO: \"Massive demand.",
-          "url": "https://x.com/SandorH0/status/2126496298195095768",
-          "views": 81
-        },
-        {
           "title": "Even @DKokotajlo, on @lexfridman, says he agrees with @DavidSacks here: any AI lab can just not do the dangerous thing.",
           "url": "https://x.com/SandorH0/status/2128262734148251933",
-          "views": 78
+          "views": 84
         }
       ]
     }
@@ -78,7 +78,7 @@
     {
       "title": "HasanAbi driving at night 🎮",
       "platform": "YouTube Shorts",
-      "views": 917,
+      "views": 940,
       "url": "https://www.youtube.com/shorts/oWPmPZWbli8"
     },
     {
