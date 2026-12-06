@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-06T09:05:46-05:00",
+  "updated_at": "2026-12-06T10:06:43-05:00",
   "totals": {
-    "views": 22614,
-    "watch_time_hours": 23.97,
-    "clips": 177
+    "views": 22640,
+    "watch_time_hours": 25.28,
+    "clips": 178
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 12359,
+      "views": 12368,
       "clips": 71,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 5165,
+      "views": 5170,
       "clips": 13,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
     "instagram_reels": {
-      "views": 2329,
+      "views": 2331,
       "clips": 29,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 2761,
-      "clips": 64,
-      "posts": 64,
+      "views": 2771,
+      "clips": 65,
+      "posts": 65,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
           "url": "https://x.com/SandorH0/status/2128625409998672095",
-          "views": 211
+          "views": 212
         },
         {
           "title": "Even @DKokotajlo, on @lexfridman, says he agrees with @DavidSacks here: any AI lab can just not do the dangerous thing.",
@@ -39,13 +39,13 @@
           "views": 113
         },
         {
-          "title": "Nvidia staff are petitioning to bring Jensen back.",
-          "url": "https://x.com/SandorH0/status/2126858686425682351",
-          "views": 100
-        },
-        {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
           "url": "https://x.com/SandorH0/status/2129349765150232778",
+          "views": 101
+        },
+        {
+          "title": "Nvidia staff are petitioning to bring Jensen back.",
+          "url": "https://x.com/SandorH0/status/2126858686425682351",
           "views": 100
         },
         {
