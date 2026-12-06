@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T11:57:43-05:00",
+  "updated_at": "2026-12-06T13:00:37-05:00",
   "totals": {
-    "views": 22685,
+    "views": 22841,
     "watch_time_hours": 25.28,
-    "clips": 178
+    "clips": 180
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,8 +12,8 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 5185,
-      "clips": 13,
+      "views": 5307,
+      "clips": 14,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
     "instagram_reels": {
@@ -22,9 +22,9 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 2801,
-      "clips": 65,
-      "posts": 65,
+      "views": 2835,
+      "clips": 66,
+      "posts": 66,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -41,7 +41,7 @@
         {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
           "url": "https://x.com/SandorH0/status/2129349765150232778",
-          "views": 106
+          "views": 111
         },
         {
           "title": "Nvidia staff are petitioning to bring Jensen back.",
@@ -51,7 +51,7 @@
         {
           "title": "In God Coded on @tabletmag, @elonmusk says \"we're creating Optimus in our image,\" and since our hands do \"tiny movements\" no other creature can, \"to Optimus,...",
           "url": "https://x.com/SandorH0/status/2128987557627113572",
-          "views": 87
+          "views": 88
         }
       ]
     }
