@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-07T09:09:24-05:00",
+  "updated_at": "2026-12-07T10:01:04-05:00",
   "totals": {
-    "views": 23484,
-    "watch_time_hours": 25.28,
-    "clips": 184
+    "views": 24108,
+    "watch_time_hours": 25.55,
+    "clips": 188
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 12368,
-      "clips": 71,
+      "views": 12837,
+      "clips": 73,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 5679,
+      "views": 5695,
       "clips": 15,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
     "instagram_reels": {
-      "views": 2331,
-      "clips": 29,
+      "views": 2462,
+      "clips": 30,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 3106,
-      "clips": 69,
-      "posts": 69,
+      "views": 3114,
+      "clips": 70,
+      "posts": 70,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
           "url": "https://x.com/SandorH0/status/2128625409998672095",
-          "views": 226
+          "views": 228
         },
         {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
@@ -46,7 +46,7 @@
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 101
+          "views": 103
         },
         {
           "title": "Nvidia staff are petitioning to bring Jensen back.",
