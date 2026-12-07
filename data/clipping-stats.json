@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T19:59:16-05:00",
+  "updated_at": "2026-12-06T21:01:51-05:00",
   "totals": {
-    "views": 23169,
+    "views": 23196,
     "watch_time_hours": 25.28,
-    "clips": 182
+    "clips": 183
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 5539,
+      "views": 5544,
       "clips": 14,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,9 +22,9 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 2931,
-      "clips": 68,
-      "posts": 68,
+      "views": 2953,
+      "clips": 69,
+      "posts": 69,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -36,7 +36,7 @@
         {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
           "url": "https://x.com/SandorH0/status/2129349765150232778",
-          "views": 118
+          "views": 120
         },
         {
           "title": "Even @DKokotajlo, on @lexfridman, says he agrees with @DavidSacks here: any AI lab can just not do the dangerous thing.",
