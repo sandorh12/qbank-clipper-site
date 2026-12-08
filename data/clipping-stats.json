@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-08T08:58:43-05:00",
+  "updated_at": "2026-12-08T10:01:07-05:00",
   "totals": {
-    "views": 25348,
-    "watch_time_hours": 25.55,
-    "clips": 195
+    "views": 26378,
+    "watch_time_hours": 25.65,
+    "clips": 201
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 12837,
-      "clips": 73,
+      "views": 13486,
+      "clips": 75,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 6554,
+      "views": 6586,
       "clips": 18,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
     "instagram_reels": {
-      "views": 2462,
-      "clips": 30,
+      "views": 2804,
+      "clips": 33,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 3495,
-      "clips": 74,
-      "posts": 74,
+      "views": 3502,
+      "clips": 75,
+      "posts": 75,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -36,7 +36,7 @@
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 145
+          "views": 146
         },
         {
           "title": "Even @DKokotajlo, on @lexfridman, says he agrees with @DavidSacks here: any AI lab can just not do the dangerous thing.",
