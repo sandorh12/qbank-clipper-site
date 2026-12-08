@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T22:06:08-05:00",
+  "updated_at": "2026-12-07T23:07:02-05:00",
   "totals": {
-    "views": 25116,
+    "views": 25161,
     "watch_time_hours": 25.55,
     "clips": 195
   },
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 6449,
+      "views": 6464,
       "clips": 18,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 3368,
+      "views": 3398,
       "clips": 74,
       "posts": 74,
       "url": "https://x.com/SandorH0",
@@ -36,7 +36,12 @@
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 131
+          "views": 136
+        },
+        {
+          "title": "Even @DKokotajlo, on @lexfridman, says he agrees with @DavidSacks here: any AI lab can just not do the dangerous thing.",
+          "url": "https://x.com/SandorH0/status/2128262734148251933",
+          "views": 126
         },
         {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
@@ -44,14 +49,9 @@
           "views": 126
         },
         {
-          "title": "Even @DKokotajlo, on @lexfridman, says he agrees with @DavidSacks here: any AI lab can just not do the dangerous thing.",
-          "url": "https://x.com/SandorH0/status/2128262734148251933",
-          "views": 125
-        },
-        {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
           "url": "https://x.com/SandorH0/status/2129621883570069986",
-          "views": 117
+          "views": 119
         }
       ]
     }
