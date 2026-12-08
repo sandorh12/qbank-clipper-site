@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T19:57:43-05:00",
+  "updated_at": "2026-12-07T20:57:40-05:00",
   "totals": {
-    "views": 25020,
+    "views": 25069,
     "watch_time_hours": 25.55,
     "clips": 194
   },
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 6414,
+      "views": 6428,
       "clips": 18,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 3307,
+      "views": 3342,
       "clips": 73,
       "posts": 73,
       "url": "https://x.com/SandorH0",
@@ -31,7 +31,12 @@
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
           "url": "https://x.com/SandorH0/status/2128625409998672095",
-          "views": 243
+          "views": 246
+        },
+        {
+          "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
+          "url": "https://x.com/SandorH0/status/2129349765150232778",
+          "views": 126
         },
         {
           "title": "Even @DKokotajlo, on @lexfridman, says he agrees with @DavidSacks here: any AI lab can just not do the dangerous thing.",
@@ -39,19 +44,14 @@
           "views": 125
         },
         {
-          "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
-          "url": "https://x.com/SandorH0/status/2129349765150232778",
-          "views": 125
+          "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
+          "url": "https://x.com/SandorH0/status/2129305233406722171",
+          "views": 123
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
           "url": "https://x.com/SandorH0/status/2129621883570069986",
-          "views": 114
-        },
-        {
-          "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
-          "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 113
+          "views": 116
         }
       ]
     }
