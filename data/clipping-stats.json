@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T16:07:47-05:00",
+  "updated_at": "2026-12-09T16:58:36-05:00",
   "totals": {
-    "views": 28351,
+    "views": 28376,
     "watch_time_hours": 26.35,
-    "clips": 213
+    "clips": 214
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 7143,
+      "views": 7148,
       "clips": 20,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,9 +22,9 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 3889,
-      "clips": 83,
-      "posts": 83,
+      "views": 3909,
+      "clips": 84,
+      "posts": 84,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -36,7 +36,7 @@
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 203
+          "views": 205
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
@@ -70,6 +70,12 @@
       "url": "https://www.youtube.com/shorts/zIX7QZilCtY"
     },
     {
+      "title": "CohhCarnage on talking old people 🎮",
+      "platform": "YouTube Shorts",
+      "views": 1064,
+      "url": "https://www.youtube.com/shorts/86250wbo6wc"
+    },
+    {
       "title": "No way",
       "platform": "TikTok",
       "views": 1021,
@@ -80,12 +86,6 @@
       "platform": "YouTube Shorts",
       "views": 1002,
       "url": "https://www.youtube.com/shorts/oWPmPZWbli8"
-    },
-    {
-      "title": "Lacy on acid swimming missions chat wait 🎮",
-      "platform": "YouTube Shorts",
-      "views": 928,
-      "url": "https://www.youtube.com/shorts/rAKS9wNBC78"
     }
   ],
   "campaigns": [
