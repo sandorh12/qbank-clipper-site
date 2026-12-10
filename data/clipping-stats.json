@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T18:59:09-05:00",
+  "updated_at": "2026-12-09T19:59:49-05:00",
   "totals": {
-    "views": 28416,
+    "views": 28441,
     "watch_time_hours": 26.35,
-    "clips": 214
+    "clips": 215
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 7158,
+      "views": 7160,
       "clips": 20,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,9 +22,9 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 3939,
-      "clips": 84,
-      "posts": 84,
+      "views": 3962,
+      "clips": 85,
+      "posts": 85,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -36,12 +36,12 @@
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 209
+          "views": 210
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
           "url": "https://x.com/SandorH0/status/2129621883570069986",
-          "views": 148
+          "views": 150
         },
         {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
@@ -51,7 +51,7 @@
         {
           "title": "Even @DKokotajlo, on @lexfridman, says he agrees with @DavidSacks here: any AI lab can just not do the dangerous thing.",
           "url": "https://x.com/SandorH0/status/2128262734148251933",
-          "views": 134
+          "views": 135
         }
       ]
     }
