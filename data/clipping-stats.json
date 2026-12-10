@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T12:07:28-05:00",
+  "updated_at": "2026-12-10T13:05:59-05:00",
   "totals": {
-    "views": 30144,
+    "views": 30193,
     "watch_time_hours": 27.57,
-    "clips": 221
+    "clips": 222
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 7308,
+      "views": 7329,
       "clips": 21,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,21 +22,21 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 4078,
-      "clips": 88,
-      "posts": 88,
+      "views": 4106,
+      "clips": 89,
+      "posts": 89,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
           "url": "https://x.com/SandorH0/status/2128625409998672095",
-          "views": 263
+          "views": 265
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 227
+          "views": 231
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
@@ -44,14 +44,14 @@
           "views": 153
         },
         {
+          "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
+          "url": "https://x.com/SandorH0/status/2130075572156174549",
+          "views": 141
+        },
+        {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
           "url": "https://x.com/SandorH0/status/2129349765150232778",
           "views": 140
-        },
-        {
-          "title": "Even @DKokotajlo, on @lexfridman, says he agrees with @DavidSacks here: any AI lab can just not do the dangerous thing.",
-          "url": "https://x.com/SandorH0/status/2128262734148251933",
-          "views": 137
         }
       ]
     }
