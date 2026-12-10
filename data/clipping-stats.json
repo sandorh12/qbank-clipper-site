@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T15:01:05-05:00",
+  "updated_at": "2026-12-10T16:06:08-05:00",
   "totals": {
-    "views": 30406,
+    "views": 30464,
     "watch_time_hours": 27.57,
-    "clips": 224
+    "clips": 225
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 7460,
+      "views": 7490,
       "clips": 22,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,9 +22,9 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 4188,
-      "clips": 90,
-      "posts": 90,
+      "views": 4216,
+      "clips": 91,
+      "posts": 91,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -36,22 +36,22 @@
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 233
+          "views": 234
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
           "url": "https://x.com/SandorH0/status/2129621883570069986",
-          "views": 155
+          "views": 157
         },
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 145
+          "views": 147
         },
         {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
           "url": "https://x.com/SandorH0/status/2129349765150232778",
-          "views": 140
+          "views": 141
         }
       ]
     }
