@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T16:59:06-05:00",
+  "updated_at": "2026-12-11T18:05:23-05:00",
   "totals": {
-    "views": 34375,
+    "views": 34410,
     "watch_time_hours": 29.12,
-    "clips": 241
+    "clips": 242
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 8433,
+      "views": 8451,
       "clips": 25,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,9 +22,9 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 4497,
-      "clips": 96,
-      "posts": 96,
+      "views": 4514,
+      "clips": 97,
+      "posts": 97,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -36,7 +36,7 @@
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 246
+          "views": 247
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
