@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T12:01:08-05:00",
+  "updated_at": "2026-12-12T13:01:11-05:00",
   "totals": {
-    "views": 38802,
+    "views": 38829,
     "watch_time_hours": 32.78,
-    "clips": 253
+    "clips": 254
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 8936,
+      "views": 8954,
       "clips": 27,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,9 +22,9 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 4669,
-      "clips": 100,
-      "posts": 100,
+      "views": 4678,
+      "clips": 101,
+      "posts": 101,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -46,7 +46,7 @@
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 169
+          "views": 170
         },
         {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
@@ -66,7 +66,7 @@
     {
       "title": "\"I'VE NEVER STOLEN A CAR\" - shroud 🎮",
       "platform": "YouTube Shorts",
-      "views": 1358,
+      "views": 1361,
       "url": "https://www.youtube.com/shorts/n3BI7Ykx8Gw"
     },
     {
@@ -82,10 +82,10 @@
       "url": "https://www.youtube.com/shorts/RPJkxFQ6WWs"
     },
     {
-      "title": "\"HOW'S HE BOOKING IT?\" - HasanAbi 🎮",
+      "title": "\"LET'S JUST SAY BAD THINGS WILL HAPPEN\" - lydiaviolet 🎮",
       "platform": "YouTube Shorts",
-      "views": 1077,
-      "url": "https://www.youtube.com/shorts/zIX7QZilCtY"
+      "views": 1096,
+      "url": "https://www.youtube.com/shorts/QQ8J5PVETCg"
     }
   ],
   "campaigns": [
