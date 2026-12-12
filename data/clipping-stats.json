@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T23:05:11-05:00",
+  "updated_at": "2026-12-12T07:05:04-05:00",
   "totals": {
-    "views": 34665,
+    "views": 34824,
     "watch_time_hours": 29.12,
-    "clips": 244
+    "clips": 245
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 8639,
+      "views": 8743,
       "clips": 26,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,9 +22,9 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 4581,
-      "clips": 98,
-      "posts": 98,
+      "views": 4636,
+      "clips": 99,
+      "posts": 99,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -36,7 +36,7 @@
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 252
+          "views": 255
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
@@ -46,7 +46,7 @@
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 166
+          "views": 167
         },
         {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
@@ -66,13 +66,13 @@
     {
       "title": "\"I'VE NEVER STOLEN A CAR\" - shroud 🎮",
       "platform": "YouTube Shorts",
-      "views": 1347,
+      "views": 1358,
       "url": "https://www.youtube.com/shorts/n3BI7Ykx8Gw"
     },
     {
       "title": "CohhCarnage on talking old people 🎮",
       "platform": "YouTube Shorts",
-      "views": 1161,
+      "views": 1162,
       "url": "https://www.youtube.com/shorts/86250wbo6wc"
     },
     {
@@ -82,10 +82,10 @@
       "url": "https://www.youtube.com/shorts/zIX7QZilCtY"
     },
     {
-      "title": "No way",
-      "platform": "TikTok",
-      "views": 1021,
-      "url": "https://www.tiktok.com/@qbankclipz._/video/7710463397636099359"
+      "title": "\"HOW LONG IS THIS TIME?\" - lydiaviolet 😳",
+      "platform": "YouTube Shorts",
+      "views": 1066,
+      "url": "https://www.youtube.com/shorts/RPJkxFQ6WWs"
     }
   ],
   "campaigns": [
