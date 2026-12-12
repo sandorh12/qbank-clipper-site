@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T18:02:42-05:00",
+  "updated_at": "2026-12-12T18:58:28-05:00",
   "totals": {
-    "views": 39348,
+    "views": 39365,
     "watch_time_hours": 32.78,
-    "clips": 257
+    "clips": 258
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,8 +12,8 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 9406,
-      "clips": 28,
+      "views": 9416,
+      "clips": 29,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
     "instagram_reels": {
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 4745,
+      "views": 4752,
       "clips": 103,
       "posts": 103,
       "url": "https://x.com/SandorH0",
@@ -46,7 +46,7 @@
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 174
+          "views": 175
         },
         {
           "title": "On @theallinpod, @friedberg says AI proved the Riemann hypothesis in a \"175,000 page mathematical proof\" that humans are still breaking down to understand.",
@@ -66,26 +66,26 @@
     {
       "title": "\"LET'S JUST SAY BAD THINGS WILL HAPPEN\" - lydiaviolet 🎮",
       "platform": "YouTube Shorts",
-      "views": 1445,
+      "views": 1454,
       "url": "https://www.youtube.com/shorts/QQ8J5PVETCg"
     },
     {
       "title": "\"I'VE NEVER STOLEN A CAR\" - shroud 🎮",
       "platform": "YouTube Shorts",
-      "views": 1362,
+      "views": 1363,
       "url": "https://www.youtube.com/shorts/n3BI7Ykx8Gw"
-    },
-    {
-      "title": "CohhCarnage on talking old people 🎮",
-      "platform": "YouTube Shorts",
-      "views": 1163,
-      "url": "https://www.youtube.com/shorts/86250wbo6wc"
     },
     {
       "title": "\"OKAY, THAT MIGHT'VE BEEN QUITE HOT\" - fanfan 🎮",
       "platform": "YouTube Shorts",
-      "views": 1138,
+      "views": 1349,
       "url": "https://www.youtube.com/shorts/BF2JYOHKnGA"
+    },
+    {
+      "title": "CohhCarnage on talking old people 🎮",
+      "platform": "YouTube Shorts",
+      "views": 1162,
+      "url": "https://www.youtube.com/shorts/86250wbo6wc"
     }
   ],
   "campaigns": [
