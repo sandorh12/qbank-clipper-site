@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:32:03-05:00",
+  "updated_at": "2026-12-15T18:34:41-05:00",
   "totals": {
     "views": 56514,
     "watch_time_hours": 59.27,
@@ -89,6 +89,13 @@
       "url": "https://www.instagram.com/qbankclipztech/",
       "label": "QBANK Clipz Tech (Instagram)",
       "handle": "@qbankclipztech"
+    },
+    "instagram_engineering": {
+      "views": 0,
+      "clips": 0,
+      "url": "https://www.instagram.com/qbankclipzengineering/",
+      "label": "QBANK Clipz Engineering (Instagram)",
+      "handle": "@qbankclipzengineering"
     }
   },
   "registry_accounts": [
@@ -96,7 +103,8 @@
     "youtube_tech",
     "youtube_engineering",
     "instagram_finance",
-    "instagram_tech"
+    "instagram_tech",
+    "instagram_engineering"
   ],
   "top_clips": [
     {
