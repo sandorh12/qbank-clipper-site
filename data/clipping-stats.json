@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T10:04:56-05:00",
+  "updated_at": "2026-12-15T10:59:32-05:00",
   "totals": {
-    "views": 55978,
+    "views": 56135,
     "watch_time_hours": 59.27,
-    "clips": 298
+    "clips": 299
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 11131,
+      "views": 11268,
       "clips": 36,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 5492,
+      "views": 5511,
       "clips": 113,
       "posts": 113,
       "url": "https://x.com/SandorH0",
@@ -44,14 +44,14 @@
           "views": 211
         },
         {
+          "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
+          "url": "https://x.com/SandorH0/status/2132203497148067914",
+          "views": 200
+        },
+        {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
           "url": "https://x.com/SandorH0/status/2129621883570069986",
           "views": 199
-        },
-        {
-          "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
-          "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 193
         }
       ]
     },
@@ -63,8 +63,8 @@
       "handle": "@qbankclipzfinance"
     },
     "youtube_tech": {
-      "views": 19,
-      "clips": 1,
+      "views": 20,
+      "clips": 2,
       "url": "https://www.youtube.com/@qbankclipztech",
       "label": "QBANK Clipz Tech",
       "handle": "@qbankclipztech"
