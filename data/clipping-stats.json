@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T18:05:57-05:00",
+  "updated_at": "2026-12-15T18:28:49-05:00",
   "totals": {
-    "views": 56491,
+    "views": 56508,
     "watch_time_hours": 59.27,
     "clips": 307
   },
@@ -56,7 +56,7 @@
       ]
     },
     "youtube_finance": {
-      "views": 61,
+      "views": 69,
       "clips": 3,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,17 +70,25 @@
       "handle": "@qbankclipztech"
     },
     "youtube_engineering": {
-      "views": 75,
+      "views": 84,
       "clips": 3,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
+    },
+    "instagram_finance": {
+      "views": 0,
+      "clips": 0,
+      "url": "https://www.instagram.com/qbankclipzfinance/",
+      "label": "QBANK Clipz Finance (Instagram)",
+      "handle": "@qbankclipzfinance"
     }
   },
   "registry_accounts": [
     "youtube_finance",
     "youtube_tech",
-    "youtube_engineering"
+    "youtube_engineering",
+    "instagram_finance"
   ],
   "top_clips": [
     {
@@ -92,13 +100,13 @@
     {
       "title": "\"I ACCIDENTALLY STOOD UP\" - Berticuss 🎮",
       "platform": "YouTube Shorts",
-      "views": 1792,
+      "views": 1794,
       "url": "https://www.youtube.com/shorts/YhmVejCZdM4"
     },
     {
       "title": "\"LET'S JUST SAY BAD THINGS WILL HAPPEN\" - lydiaviolet 🎮",
       "platform": "YouTube Shorts",
-      "views": 1661,
+      "views": 1664,
       "url": "https://www.youtube.com/shorts/QQ8J5PVETCg"
     },
     {
