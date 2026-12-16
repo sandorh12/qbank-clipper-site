@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T19:04:10-05:00",
+  "updated_at": "2026-12-15T19:57:37-05:00",
   "totals": {
-    "views": 56543,
+    "views": 56627,
     "watch_time_hours": 59.27,
-    "clips": 307
+    "clips": 309
   },
   "platforms": {
     "youtube_shorts": {
@@ -22,9 +22,9 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 5643,
-      "clips": 115,
-      "posts": 115,
+      "views": 5694,
+      "clips": 116,
+      "posts": 116,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -41,7 +41,7 @@
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 221
+          "views": 226
         },
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
@@ -56,15 +56,15 @@
       ]
     },
     "youtube_finance": {
-      "views": 73,
+      "views": 81,
       "clips": 3,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
       "handle": "@qbankclipzfinance"
     },
     "youtube_tech": {
-      "views": 32,
-      "clips": 3,
+      "views": 57,
+      "clips": 4,
       "url": "https://www.youtube.com/@qbankclipztech",
       "label": "QBANK Clipz Tech",
       "handle": "@qbankclipztech"
