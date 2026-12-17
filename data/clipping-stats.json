@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T16:07:17-05:00",
+  "updated_at": "2026-12-17T17:04:09-05:00",
   "totals": {
-    "views": 61400,
+    "views": 61484,
     "watch_time_hours": 80.17,
-    "clips": 350
+    "clips": 353
   },
   "platforms": {
     "youtube_shorts": {
@@ -22,21 +22,21 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 6593,
-      "clips": 123,
-      "posts": 123,
+      "views": 6648,
+      "clips": 124,
+      "posts": 124,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 299
+          "views": 300
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
           "url": "https://x.com/SandorH0/status/2128625409998672095",
-          "views": 285
+          "views": 287
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
@@ -46,17 +46,17 @@
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 224
+          "views": 226
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
           "url": "https://x.com/SandorH0/status/2129621883570069986",
-          "views": 208
+          "views": 209
         }
       ]
     },
     "youtube_finance": {
-      "views": 613,
+      "views": 614,
       "clips": 6,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,8 +70,8 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 325,
-      "clips": 6,
+      "views": 335,
+      "clips": 7,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
@@ -84,15 +84,15 @@
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 77,
+      "views": 94,
       "clips": 2,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 100,
-      "clips": 2,
+      "views": 101,
+      "clips": 3,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
       "handle": "@qbankclipzengineering"
@@ -116,13 +116,13 @@
     {
       "title": "\"I ACCIDENTALLY STOOD UP\" - Berticuss 🎮",
       "platform": "YouTube Shorts",
-      "views": 1913,
+      "views": 1920,
       "url": "https://www.youtube.com/shorts/YhmVejCZdM4"
     },
     {
       "title": "\"LET'S JUST SAY BAD THINGS WILL HAPPEN\" - lydiaviolet 🎮",
       "platform": "YouTube Shorts",
-      "views": 1674,
+      "views": 1675,
       "url": "https://www.youtube.com/shorts/QQ8J5PVETCg"
     },
     {
