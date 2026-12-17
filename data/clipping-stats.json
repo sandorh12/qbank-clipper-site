@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T20:02:54-05:00",
+  "updated_at": "2026-12-16T20:59:01-05:00",
   "totals": {
-    "views": 57610,
+    "views": 57844,
     "watch_time_hours": 59.27,
-    "clips": 312
+    "clips": 316
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 11577,
+      "views": 11589,
       "clips": 37,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,9 +22,9 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 5963,
-      "clips": 117,
-      "posts": 117,
+      "views": 6141,
+      "clips": 119,
+      "posts": 119,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -41,12 +41,12 @@
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 265
+          "views": 269
         },
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 219
+          "views": 220
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
@@ -63,14 +63,14 @@
       "handle": "@qbankclipzfinance"
     },
     "youtube_tech": {
-      "views": 104,
-      "clips": 4,
+      "views": 105,
+      "clips": 5,
       "url": "https://www.youtube.com/@qbankclipztech",
       "label": "QBANK Clipz Tech",
       "handle": "@qbankclipztech"
     },
     "youtube_engineering": {
-      "views": 266,
+      "views": 274,
       "clips": 4,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
@@ -84,8 +84,8 @@
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 0,
-      "clips": 0,
+      "views": 35,
+      "clips": 1,
       "url": "https://www.instagram.com/qbankclipztech/",
       "label": "QBANK Clipz Tech (Instagram)",
       "handle": "@qbankclipztech"
@@ -116,7 +116,7 @@
     {
       "title": "\"I ACCIDENTALLY STOOD UP\" - Berticuss 🎮",
       "platform": "YouTube Shorts",
-      "views": 1884,
+      "views": 1883,
       "url": "https://www.youtube.com/shorts/YhmVejCZdM4"
     },
     {
