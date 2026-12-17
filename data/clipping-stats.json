@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-17T07:04:15-05:00",
+  "updated_at": "2026-12-17T07:58:42-05:00",
   "totals": {
-    "views": 60425,
+    "views": 60527,
     "watch_time_hours": 82.18,
     "clips": 338
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 36581,
+      "views": 36591,
       "clips": 112,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 11625,
+      "views": 11626,
       "clips": 37,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 6227,
+      "views": 6314,
       "clips": 119,
       "posts": 119,
       "url": "https://x.com/SandorH0",
@@ -34,14 +34,14 @@
           "views": 284
         },
         {
-          "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
-          "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 278
-        },
-        {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 273
+          "views": 283
+        },
+        {
+          "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
+          "url": "https://x.com/SandorH0/status/2129305233406722171",
+          "views": 282
         },
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
@@ -51,7 +51,7 @@
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
           "url": "https://x.com/SandorH0/status/2129621883570069986",
-          "views": 205
+          "views": 206
         }
       ]
     },
@@ -63,14 +63,14 @@
       "handle": "@qbankclipzfinance"
     },
     "youtube_tech": {
-      "views": 125,
+      "views": 127,
       "clips": 5,
       "url": "https://www.youtube.com/@qbankclipztech",
       "label": "QBANK Clipz Tech",
       "handle": "@qbankclipztech"
     },
     "youtube_engineering": {
-      "views": 314,
+      "views": 316,
       "clips": 5,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
@@ -116,7 +116,7 @@
     {
       "title": "\"I ACCIDENTALLY STOOD UP\" - Berticuss 🎮",
       "platform": "YouTube Shorts",
-      "views": 1899,
+      "views": 1901,
       "url": "https://www.youtube.com/shorts/YhmVejCZdM4"
     },
     {
