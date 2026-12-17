@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T11:15:04-05:00",
+  "updated_at": "2026-12-17T12:07:25-05:00",
   "totals": {
-    "views": 60987,
+    "views": 61065,
     "watch_time_hours": 80.17,
-    "clips": 344
+    "clips": 346
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 11730,
+      "views": 11748,
       "clips": 38,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 6342,
+      "views": 6355,
       "clips": 119,
       "posts": 119,
       "url": "https://x.com/SandorH0",
@@ -31,7 +31,7 @@
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 288
+          "views": 289
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
@@ -77,22 +77,22 @@
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 18,
-      "clips": 1,
+      "views": 24,
+      "clips": 2,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 49,
+      "views": 52,
       "clips": 2,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 36,
-      "clips": 1,
+      "views": 74,
+      "clips": 2,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
       "handle": "@qbankclipzengineering"
