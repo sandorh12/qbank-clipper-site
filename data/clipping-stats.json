@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:06:08-05:00",
+  "updated_at": "2026-12-17T11:15:04-05:00",
   "totals": {
     "views": 60987,
     "watch_time_hours": 80.17,
@@ -65,9 +65,9 @@
     "youtube_tech": {
       "views": 127,
       "clips": 5,
-      "url": "https://www.youtube.com/@qbankclipztech",
-      "label": "QBANK Clipz Tech",
-      "handle": "@qbankclipztech"
+      "url": "https://www.youtube.com/@qbankclipzvilla",
+      "label": "QBANK Clipz Villa",
+      "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
       "views": 321,
@@ -86,9 +86,9 @@
     "instagram_tech": {
       "views": 49,
       "clips": 2,
-      "url": "https://www.instagram.com/qbankclipztech/",
-      "label": "QBANK Clipz Tech (Instagram)",
-      "handle": "@qbankclipztech"
+      "url": "https://www.instagram.com/qbankclipzvilla/",
+      "label": "QBANK Clipz Villa (Instagram)",
+      "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
       "views": 36,
