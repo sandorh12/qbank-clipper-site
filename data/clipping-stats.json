@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T12:07:25-05:00",
+  "updated_at": "2026-12-17T12:59:51-05:00",
   "totals": {
-    "views": 61065,
+    "views": 61117,
     "watch_time_hours": 80.17,
-    "clips": 346
+    "clips": 347
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,7 +12,7 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 11748,
+      "views": 11761,
       "clips": 38,
       "url": "https://www.tiktok.com/@qbankclipz._"
     },
@@ -22,16 +22,16 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 6355,
-      "clips": 119,
-      "posts": 119,
+      "views": 6371,
+      "clips": 120,
+      "posts": 120,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 289
+          "views": 290
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
@@ -41,7 +41,7 @@
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 282
+          "views": 284
         },
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
@@ -77,21 +77,21 @@
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 24,
+      "views": 26,
       "clips": 2,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 52,
+      "views": 54,
       "clips": 2,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 74,
+      "views": 93,
       "clips": 2,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
@@ -116,7 +116,7 @@
     {
       "title": "\"I ACCIDENTALLY STOOD UP\" - Berticuss 🎮",
       "platform": "YouTube Shorts",
-      "views": 1906,
+      "views": 1905,
       "url": "https://www.youtube.com/shorts/YhmVejCZdM4"
     },
     {
