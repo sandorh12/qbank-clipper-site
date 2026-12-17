@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T17:04:09-05:00",
+  "updated_at": "2026-12-17T18:06:45-05:00",
   "totals": {
-    "views": 61484,
+    "views": 61534,
     "watch_time_hours": 80.17,
-    "clips": 353
+    "clips": 354
   },
   "platforms": {
     "youtube_shorts": {
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 6648,
+      "views": 6674,
       "clips": 124,
       "posts": 124,
       "url": "https://x.com/SandorH0",
@@ -31,7 +31,7 @@
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 300
+          "views": 301
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
@@ -56,8 +56,8 @@
       ]
     },
     "youtube_finance": {
-      "views": 614,
-      "clips": 6,
+      "views": 615,
+      "clips": 7,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
       "handle": "@qbankclipzfinance"
@@ -70,7 +70,7 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 335,
+      "views": 340,
       "clips": 7,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
@@ -84,14 +84,14 @@
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 94,
+      "views": 98,
       "clips": 2,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 101,
+      "views": 115,
       "clips": 3,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
