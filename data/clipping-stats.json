@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T09:07:26-05:00",
+  "updated_at": "2026-12-18T10:09:40-05:00",
   "totals": {
-    "views": 62228,
-    "watch_time_hours": 80.17,
-    "clips": 362
+    "views": 62685,
+    "watch_time_hours": 82.78,
+    "clips": 366
   },
   "platforms": {
     "youtube_shorts": {
@@ -17,12 +17,12 @@
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 5180,
-      "clips": 54,
+      "views": 5608,
+      "clips": 58,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 6957,
+      "views": 6968,
       "clips": 127,
       "posts": 127,
       "url": "https://x.com/SandorH0",
@@ -30,27 +30,27 @@
       "top_clips": [
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
-          "url": "https://x.com/SandorH0/status/2132203497148067914",
+          "url": "https://x.com/i/status/2132203497148067914",
           "views": 318
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
-          "url": "https://x.com/SandorH0/status/2128625409998672095",
+          "url": "https://x.com/i/status/2128625409998672095",
           "views": 287
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
-          "url": "https://x.com/SandorH0/status/2129305233406722171",
+          "url": "https://x.com/i/status/2129305233406722171",
           "views": 285
         },
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
-          "url": "https://x.com/SandorH0/status/2130075572156174549",
+          "url": "https://x.com/i/status/2130075572156174549",
           "views": 228
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
-          "url": "https://x.com/SandorH0/status/2129621883570069986",
+          "url": "https://x.com/i/status/2129621883570069986",
           "views": 209
         }
       ]
@@ -70,14 +70,14 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 483,
+      "views": 497,
       "clips": 8,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 132,
+      "views": 133,
       "clips": 3,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
@@ -91,7 +91,7 @@
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 200,
+      "views": 203,
       "clips": 4,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
@@ -116,7 +116,7 @@
     {
       "title": "\"I ACCIDENTALLY STOOD UP\" - Berticuss 🎮",
       "platform": "YouTube Shorts",
-      "views": 1919,
+      "views": 1918,
       "url": "https://www.youtube.com/shorts/YhmVejCZdM4"
     },
     {
