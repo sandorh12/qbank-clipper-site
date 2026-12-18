@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T18:06:45-05:00",
+  "updated_at": "2026-12-17T19:02:42-05:00",
   "totals": {
-    "views": 61534,
+    "views": 61605,
     "watch_time_hours": 80.17,
-    "clips": 354
+    "clips": 355
   },
   "platforms": {
     "youtube_shorts": {
@@ -22,16 +22,16 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 6674,
-      "clips": 124,
-      "posts": 124,
+      "views": 6699,
+      "clips": 125,
+      "posts": 125,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 301
+          "views": 302
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
@@ -77,21 +77,21 @@
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 28,
+      "views": 62,
       "clips": 2,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 98,
+      "views": 103,
       "clips": 2,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 115,
+      "views": 122,
       "clips": 3,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
