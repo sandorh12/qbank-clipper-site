@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T12:58:06-05:00",
+  "updated_at": "2026-12-19T14:04:02-05:00",
   "totals": {
-    "views": 64271,
+    "views": 64317,
     "watch_time_hours": 82.78,
-    "clips": 394
+    "clips": 395
   },
   "platforms": {
     "youtube_shorts": {
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 7637,
+      "views": 7653,
       "clips": 135,
       "posts": 135,
       "url": "https://x.com/SandorH0",
@@ -30,33 +30,33 @@
       "top_clips": [
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
-          "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 349
+          "url": "https://x.com/i/status/2132203497148067914",
+          "views": 350
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
-          "url": "https://x.com/SandorH0/status/2129305233406722171",
+          "url": "https://x.com/i/status/2129305233406722171",
           "views": 293
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
-          "url": "https://x.com/SandorH0/status/2128625409998672095",
-          "views": 291
+          "url": "https://x.com/i/status/2128625409998672095",
+          "views": 292
         },
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
-          "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 238
+          "url": "https://x.com/i/status/2130075572156174549",
+          "views": 239
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
-          "url": "https://x.com/SandorH0/status/2129621883570069986",
-          "views": 212
+          "url": "https://x.com/i/status/2129621883570069986",
+          "views": 213
         }
       ]
     },
     "youtube_finance": {
-      "views": 676,
+      "views": 680,
       "clips": 12,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,14 +70,14 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 761,
-      "clips": 12,
+      "views": 769,
+      "clips": 13,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 207,
+      "views": 220,
       "clips": 7,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
@@ -91,7 +91,7 @@
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 702,
+      "views": 707,
       "clips": 8,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
