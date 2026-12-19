@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T21:04:19-05:00",
+  "updated_at": "2026-12-18T22:03:25-05:00",
   "totals": {
-    "views": 63632,
+    "views": 63682,
     "watch_time_hours": 82.78,
-    "clips": 389
+    "clips": 390
   },
   "platforms": {
     "youtube_shorts": {
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 7460,
+      "views": 7467,
       "clips": 134,
       "posts": 134,
       "url": "https://x.com/SandorH0",
@@ -70,7 +70,7 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 661,
+      "views": 681,
       "clips": 11,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
@@ -84,15 +84,15 @@
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 175,
+      "views": 179,
       "clips": 6,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 387,
-      "clips": 7,
+      "views": 406,
+      "clips": 8,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
       "handle": "@qbankclipzengineering"
