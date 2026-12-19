@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T10:06:52-05:00",
+  "updated_at": "2026-12-19T10:59:28-05:00",
   "totals": {
-    "views": 64126,
+    "views": 64150,
     "watch_time_hours": 82.78,
-    "clips": 390
+    "clips": 393
   },
   "platforms": {
     "youtube_shorts": {
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 7610,
+      "views": 7618,
       "clips": 134,
       "posts": 134,
       "url": "https://x.com/SandorH0",
@@ -46,7 +46,7 @@
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 235
+          "views": 237
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
@@ -56,8 +56,8 @@
       ]
     },
     "youtube_finance": {
-      "views": 671,
-      "clips": 11,
+      "views": 676,
+      "clips": 12,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
       "handle": "@qbankclipzfinance"
@@ -70,21 +70,21 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 733,
-      "clips": 11,
+      "views": 741,
+      "clips": 12,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 203,
-      "clips": 6,
+      "views": 205,
+      "clips": 7,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 195,
+      "views": 196,
       "clips": 6,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
