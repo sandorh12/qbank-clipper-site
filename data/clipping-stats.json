@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T20:03:35-05:00",
+  "updated_at": "2026-12-18T21:04:19-05:00",
   "totals": {
-    "views": 63590,
+    "views": 63632,
     "watch_time_hours": 82.78,
-    "clips": 385
+    "clips": 389
   },
   "platforms": {
     "youtube_shorts": {
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 7447,
+      "views": 7460,
       "clips": 134,
       "posts": 134,
       "url": "https://x.com/SandorH0",
@@ -31,7 +31,7 @@
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 337
+          "views": 339
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
@@ -46,7 +46,7 @@
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 233
+          "views": 234
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
@@ -56,7 +56,7 @@
       ]
     },
     "youtube_finance": {
-      "views": 661,
+      "views": 665,
       "clips": 11,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -64,20 +64,20 @@
     },
     "youtube_tech": {
       "views": 127,
-      "clips": 5,
+      "clips": 6,
       "url": "https://www.youtube.com/@qbankclipzvilla",
       "label": "QBANK Clipz Villa",
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 638,
-      "clips": 10,
+      "views": 661,
+      "clips": 11,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 191,
+      "views": 192,
       "clips": 6,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
@@ -85,14 +85,14 @@
     },
     "instagram_tech": {
       "views": 175,
-      "clips": 5,
+      "clips": 6,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 386,
-      "clips": 6,
+      "views": 387,
+      "clips": 7,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
       "handle": "@qbankclipzengineering"
