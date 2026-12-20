@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T18:01:53-05:00",
+  "updated_at": "2026-12-20T18:59:31-05:00",
   "totals": {
-    "views": 58442,
-    "watch_time_hours": 96.78,
-    "clips": 383
+    "views": 58561,
+    "watch_time_hours": 1.43,
+    "clips": 384
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,19 +12,19 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 626,
+      "views": 636,
       "clips": 7,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 7381,
+      "views": 7425,
       "clips": 57,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 6976,
-      "clips": 132,
-      "posts": 132,
+      "views": 6995,
+      "clips": 133,
+      "posts": 133,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
@@ -77,14 +77,14 @@
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 381,
+      "views": 418,
       "clips": 10,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 210,
+      "views": 219,
       "clips": 7,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
@@ -108,31 +108,31 @@
   ],
   "top_clips": [
     {
-      "title": "Chat is in shambles over HasanAbi 🎮",
+      "title": "HASANABI-1127-165758",
       "platform": "YouTube Shorts",
       "views": 2488,
       "url": "https://www.youtube.com/shorts/uYaf0KXn5QQ"
     },
     {
-      "title": "\"I ACCIDENTALLY STOOD UP\" - Berticuss 🎮",
+      "title": "BERTICUSS-1213-115116",
       "platform": "YouTube Shorts",
-      "views": 1920,
+      "views": 1919,
       "url": "https://www.youtube.com/shorts/YhmVejCZdM4"
     },
     {
-      "title": "\"LET'S JUST SAY BAD THINGS WILL HAPPEN\" - lydiaviolet 🎮",
+      "title": "LYDIAVIOLE-1211-163640",
       "platform": "YouTube Shorts",
-      "views": 1677,
+      "views": 1675,
       "url": "https://www.youtube.com/shorts/QQ8J5PVETCg"
     },
     {
-      "title": "\"OKAY, THAT MIGHT'VE BEEN QUITE HOT\" - fanfan 🎮",
+      "title": "FANFAN-1210-113046",
       "platform": "YouTube Shorts",
-      "views": 1613,
+      "views": 1612,
       "url": "https://www.youtube.com/shorts/BF2JYOHKnGA"
     },
     {
-      "title": "\"I'VE NEVER STOLEN A CAR\" - shroud 🎮",
+      "title": "SHROUD-1210-161018",
       "platform": "YouTube Shorts",
       "views": 1392,
       "url": "https://www.youtube.com/shorts/n3BI7Ykx8Gw"
@@ -140,14 +140,19 @@
   ],
   "campaigns": [
     {
-      "name": "Clix GTA VI Marathon",
-      "views": 3,
-      "clips": 2
+      "name": "LACY GTA VI Marathon Pool",
+      "views": 2809,
+      "clips": 28
     },
     {
-      "name": "LACY GTA VI Marathon Pool",
-      "views": 1,
-      "clips": 1
+      "name": "YourRAGE GTA 6 Pool",
+      "views": 1549,
+      "clips": 11
+    },
+    {
+      "name": "Clix GTA VI Marathon",
+      "views": 433,
+      "clips": 4
     }
   ]
 }
