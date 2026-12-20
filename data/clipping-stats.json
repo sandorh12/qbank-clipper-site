@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T19:03:57-05:00",
+  "updated_at": "2026-12-19T20:02:22-05:00",
   "totals": {
-    "views": 64681,
+    "views": 64774,
     "watch_time_hours": 82.78,
-    "clips": 402
+    "clips": 403
   },
   "platforms": {
     "youtube_shorts": {
@@ -22,16 +22,16 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 7720,
-      "clips": 137,
-      "posts": 137,
+      "views": 7734,
+      "clips": 138,
+      "posts": 138,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 357
+          "views": 359
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
@@ -70,14 +70,14 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 845,
+      "views": 846,
       "clips": 14,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 270,
+      "views": 296,
       "clips": 8,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
@@ -91,7 +91,7 @@
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 870,
+      "views": 922,
       "clips": 10,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
