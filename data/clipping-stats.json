@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T16:01:49-05:00",
+  "updated_at": "2026-12-20T17:03:32-05:00",
   "totals": {
-    "views": 57816,
+    "views": 57956,
     "watch_time_hours": 96.78,
-    "clips": 377
+    "clips": 379
   },
   "platforms": {
     "youtube_shorts": {
@@ -12,17 +12,17 @@
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 595,
-      "clips": 6,
+      "views": 596,
+      "clips": 7,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 7311,
-      "clips": 57,
+      "views": 7296,
+      "clips": 56,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 6955,
+      "views": 6972,
       "clips": 132,
       "posts": 132,
       "url": "https://x.com/SandorH0",
@@ -31,7 +31,7 @@
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 371
+          "views": 375
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
@@ -46,12 +46,12 @@
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 245
+          "views": 246
         },
         {
           "title": "On @theallinpod, @friedberg argues AI is \"a real threat to the functioning of the state itself\" because it's \"more powerful than the government.\" That explai...",
           "url": "https://x.com/SandorH0/status/2129621883570069986",
-          "views": 214
+          "views": 215
         }
       ]
     },
@@ -64,34 +64,34 @@
     },
     "youtube_tech": {
       "views": 2,
-      "clips": 6,
+      "clips": 7,
       "url": "https://www.youtube.com/@qbankclipzvilla",
       "label": "QBANK Clipz Villa",
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 1058,
+      "views": 1062,
       "clips": 16,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 370,
+      "views": 376,
       "clips": 9,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 203,
-      "clips": 6,
+      "views": 205,
+      "clips": 7,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 1099,
+      "views": 1224,
       "clips": 12,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
@@ -122,7 +122,7 @@
     {
       "title": "\"LET'S JUST SAY BAD THINGS WILL HAPPEN\" - lydiaviolet 🎮",
       "platform": "YouTube Shorts",
-      "views": 1676,
+      "views": 1677,
       "url": "https://www.youtube.com/shorts/QQ8J5PVETCg"
     },
     {
