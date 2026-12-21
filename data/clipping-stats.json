@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-21T10:10:40-05:00",
+  "updated_at": "2026-12-21T11:06:29-05:00",
   "totals": {
-    "views": 60263,
+    "views": 60403,
     "watch_time_hours": 96.78,
-    "clips": 397
+    "clips": 398
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 40561,
+      "views": 40562,
       "clips": 120,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 890,
+      "views": 896,
       "clips": 9,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 7512,
+      "views": 7513,
       "clips": 58,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 7136,
+      "views": 7140,
       "clips": 133,
       "posts": 133,
       "url": "https://x.com/SandorH0",
@@ -36,7 +36,7 @@
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 298
+          "views": 299
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
@@ -70,7 +70,7 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 1284,
+      "views": 1337,
       "clips": 18,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
@@ -91,8 +91,8 @@
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 1345,
-      "clips": 13,
+      "views": 1420,
+      "clips": 14,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
       "handle": "@qbankclipzengineering"
