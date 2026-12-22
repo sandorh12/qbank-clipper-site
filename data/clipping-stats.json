@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-22T12:58:04-05:00",
+  "updated_at": "2026-12-22T14:00:48-05:00",
   "totals": {
-    "views": 64979,
-    "watch_time_hours": 97.1,
-    "clips": 435
+    "views": 65155,
+    "watch_time_hours": 97.08,
+    "clips": 438
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 41782,
+      "views": 41784,
       "clips": 122,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1166,
-      "clips": 12,
+      "views": 1181,
+      "clips": 13,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 7721,
+      "views": 7726,
       "clips": 60,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 7540,
+      "views": 7568,
       "clips": 141,
       "posts": 141,
       "url": "https://x.com/SandorH0",
@@ -31,7 +31,7 @@
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 401
+          "views": 403
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
@@ -51,12 +51,12 @@
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 251
+          "views": 252
         }
       ]
     },
     "youtube_finance": {
-      "views": 730,
+      "views": 728,
       "clips": 21,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,29 +70,29 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2024,
-      "clips": 21,
+      "views": 2094,
+      "clips": 22,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 729,
+      "views": 733,
       "clips": 15,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 483,
+      "views": 489,
       "clips": 13,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 2799,
-      "clips": 17,
+      "views": 2847,
+      "clips": 18,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
       "handle": "@qbankclipzengineering"
