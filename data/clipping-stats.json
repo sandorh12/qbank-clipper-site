@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-21T21:04:01-05:00",
+  "updated_at": "2026-12-21T21:59:19-05:00",
   "totals": {
-    "views": 62484,
+    "views": 62760,
     "watch_time_hours": 97.1,
-    "clips": 424
+    "clips": 425
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 41314,
+      "views": 41357,
       "clips": 121,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1094,
+      "views": 1117,
       "clips": 11,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 7520,
+      "views": 7527,
       "clips": 59,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 7300,
+      "views": 7312,
       "clips": 140,
       "posts": 140,
       "url": "https://x.com/SandorH0",
@@ -56,7 +56,7 @@
       ]
     },
     "youtube_finance": {
-      "views": 718,
+      "views": 720,
       "clips": 20,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,28 +70,28 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 1886,
+      "views": 1887,
       "clips": 20,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 674,
-      "clips": 13,
+      "views": 680,
+      "clips": 14,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 383,
+      "views": 419,
       "clips": 12,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 1590,
+      "views": 1736,
       "clips": 16,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
