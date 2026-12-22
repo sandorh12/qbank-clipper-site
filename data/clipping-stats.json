@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-22T11:03:45-05:00",
+  "updated_at": "2026-12-22T12:58:04-05:00",
   "totals": {
-    "views": 64688,
+    "views": 64979,
     "watch_time_hours": 97.1,
-    "clips": 428
+    "clips": 435
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 41768,
-      "clips": 121,
+      "views": 41782,
+      "clips": 122,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1126,
-      "clips": 11,
+      "views": 1166,
+      "clips": 12,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 7709,
+      "views": 7721,
       "clips": 60,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 7505,
-      "clips": 140,
-      "posts": 140,
+      "views": 7540,
+      "clips": 141,
+      "posts": 141,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
-          "url": "https://x.com/i/status/2132203497148067914",
-          "views": 400
+          "url": "https://x.com/SandorH0/status/2132203497148067914",
+          "views": 401
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
-          "url": "https://x.com/i/status/2129305233406722171",
+          "url": "https://x.com/SandorH0/status/2129305233406722171",
           "views": 305
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
-          "url": "https://x.com/i/status/2128625409998672095",
+          "url": "https://x.com/SandorH0/status/2128625409998672095",
           "views": 295
         },
         {
@@ -50,48 +50,48 @@
         },
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
-          "url": "https://x.com/i/status/2130075572156174549",
+          "url": "https://x.com/SandorH0/status/2130075572156174549",
           "views": 251
         }
       ]
     },
     "youtube_finance": {
-      "views": 727,
-      "clips": 20,
+      "views": 730,
+      "clips": 21,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
       "handle": "@qbankclipzfinance"
     },
     "youtube_tech": {
       "views": 5,
-      "clips": 12,
+      "clips": 13,
       "url": "https://www.youtube.com/@qbankclipzvilla",
       "label": "QBANK Clipz Villa",
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 1998,
+      "views": 2024,
       "clips": 21,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 723,
-      "clips": 14,
+      "views": 729,
+      "clips": 15,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 458,
-      "clips": 12,
+      "views": 483,
+      "clips": 13,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 2669,
+      "views": 2799,
       "clips": 17,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
