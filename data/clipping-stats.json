@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-23T17:03:54-05:00",
+  "updated_at": "2026-12-23T18:07:48-05:00",
   "totals": {
-    "views": 69181,
+    "views": 69838,
     "watch_time_hours": 104.07,
-    "clips": 476
+    "clips": 477
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 43598,
+      "views": 44070,
       "clips": 126,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1513,
+      "views": 1554,
       "clips": 16,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8073,
+      "views": 8080,
       "clips": 63,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 8176,
+      "views": 8185,
       "clips": 149,
       "posts": 149,
       "url": "https://x.com/SandorH0",
@@ -30,17 +30,17 @@
       "top_clips": [
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
-          "url": "https://x.com/i/status/2132203497148067914",
-          "views": 406
+          "url": "https://x.com/SandorH0/status/2132203497148067914",
+          "views": 407
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
-          "url": "https://x.com/i/status/2129305233406722171",
+          "url": "https://x.com/SandorH0/status/2129305233406722171",
           "views": 307
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
-          "url": "https://x.com/i/status/2128625409998672095",
+          "url": "https://x.com/SandorH0/status/2128625409998672095",
           "views": 295
         },
         {
@@ -50,13 +50,13 @@
         },
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
-          "url": "https://x.com/i/status/2130075572156174549",
+          "url": "https://x.com/SandorH0/status/2130075572156174549",
           "views": 253
         }
       ]
     },
     "youtube_finance": {
-      "views": 766,
+      "views": 767,
       "clips": 26,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,8 +70,8 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2281,
-      "clips": 24,
+      "views": 2322,
+      "clips": 25,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
@@ -84,7 +84,7 @@
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 629,
+      "views": 715,
       "clips": 17,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
