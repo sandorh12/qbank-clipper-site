@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T22:05:18-05:00",
+  "updated_at": "2026-12-22T23:02:37-05:00",
   "totals": {
-    "views": 67371,
+    "views": 67615,
     "watch_time_hours": 99.82,
-    "clips": 454
+    "clips": 456
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 42982,
+      "views": 43037,
       "clips": 124,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1401,
+      "views": 1408,
       "clips": 14,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 7754,
+      "views": 7779,
       "clips": 144,
       "posts": 144,
       "url": "https://x.com/SandorH0",
@@ -51,13 +51,13 @@
         {
           "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
           "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 252
+          "views": 253
         }
       ]
     },
     "youtube_finance": {
-      "views": 736,
-      "clips": 23,
+      "views": 735,
+      "clips": 24,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
       "handle": "@qbankclipzfinance"
@@ -70,28 +70,28 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2222,
+      "views": 2226,
       "clips": 23,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 763,
-      "clips": 16,
+      "views": 765,
+      "clips": 17,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 516,
+      "views": 546,
       "clips": 15,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 3072,
+      "views": 3194,
       "clips": 19,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
