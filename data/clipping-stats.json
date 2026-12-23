@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-23T13:01:48-05:00",
+  "updated_at": "2026-12-23T14:58:15-05:00",
   "totals": {
-    "views": 68731,
+    "views": 68917,
     "watch_time_hours": 99.82,
-    "clips": 469
+    "clips": 470
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 43467,
+      "views": 43480,
       "clips": 125,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1424,
+      "views": 1501,
       "clips": 15,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
@@ -22,16 +22,16 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 8044,
-      "clips": 148,
-      "posts": 148,
+      "views": 8107,
+      "clips": 149,
+      "posts": 149,
       "url": "https://x.com/SandorH0",
       "note": "X views and clip counts are original, clip, and quote posts only, excluding replies, since Nov 24, 2026.",
       "top_clips": [
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 404
+          "views": 405
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
@@ -56,7 +56,7 @@
       ]
     },
     "youtube_finance": {
-      "views": 761,
+      "views": 766,
       "clips": 25,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,14 +70,14 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2257,
+      "views": 2281,
       "clips": 24,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 803,
+      "views": 805,
       "clips": 18,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
@@ -91,7 +91,7 @@
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 3321,
+      "views": 3323,
       "clips": 20,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
