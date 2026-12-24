@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-24T13:59:28-05:00",
+  "updated_at": "2026-12-24T16:03:55-05:00",
   "totals": {
-    "views": 72382,
-    "watch_time_hours": 104.07,
-    "clips": 499
+    "views": 73047,
+    "watch_time_hours": 108.53,
+    "clips": 500
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 45234,
+      "views": 45782,
       "clips": 128,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1797,
+      "views": 1832,
       "clips": 18,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8125,
+      "views": 8135,
       "clips": 65,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 8389,
+      "views": 8415,
       "clips": 152,
       "posts": 152,
       "url": "https://x.com/SandorH0",
@@ -31,7 +31,7 @@
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 412
+          "views": 413
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
@@ -39,14 +39,14 @@
           "views": 308
         },
         {
+          "title": "I'm with Chamath: chip forecasts that assume a straight line keep getting beaten.",
+          "url": "https://x.com/SandorH0/status/2135190696906662017",
+          "views": 298
+        },
+        {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
           "url": "https://x.com/SandorH0/status/2128625409998672095",
           "views": 295
-        },
-        {
-          "title": "I'm with Chamath: chip forecasts that assume a straight line keep getting beaten.",
-          "url": "https://x.com/SandorH0/status/2135190696906662017",
-          "views": 290
         },
         {
           "title": "Critics won't like this, but I'm with Jason: Elon's timelines keep turning real.",
@@ -70,7 +70,7 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2502,
+      "views": 2506,
       "clips": 27,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
@@ -78,20 +78,20 @@
     },
     "instagram_finance": {
       "views": 834,
-      "clips": 20,
+      "clips": 21,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 764,
+      "views": 772,
       "clips": 19,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 3950,
+      "views": 3984,
       "clips": 23,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
