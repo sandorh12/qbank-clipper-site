@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-23T20:03:43-05:00",
+  "updated_at": "2026-12-23T21:07:50-05:00",
   "totals": {
-    "views": 70438,
+    "views": 70728,
     "watch_time_hours": 104.07,
-    "clips": 479
+    "clips": 482
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 44408,
-      "clips": 126,
+      "views": 44627,
+      "clips": 127,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1594,
+      "views": 1607,
       "clips": 16,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8080,
-      "clips": 63,
+      "views": 8081,
+      "clips": 64,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 8228,
+      "views": 8232,
       "clips": 149,
       "posts": 149,
       "url": "https://x.com/SandorH0",
@@ -51,13 +51,13 @@
         {
           "title": "I'm with Chamath: chip forecasts that assume a straight line keep getting beaten.",
           "url": "https://x.com/SandorH0/status/2135190696906662017",
-          "views": 254
+          "views": 257
         }
       ]
     },
     "youtube_finance": {
-      "views": 773,
-      "clips": 26,
+      "views": 774,
+      "clips": 27,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
       "handle": "@qbankclipzfinance"
@@ -70,7 +70,7 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2347,
+      "views": 2391,
       "clips": 25,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
@@ -91,7 +91,7 @@
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 3469,
+      "views": 3477,
       "clips": 21,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
