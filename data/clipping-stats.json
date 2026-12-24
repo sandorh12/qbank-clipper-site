@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-24T16:59:01-05:00",
+  "updated_at": "2026-12-24T18:59:06-05:00",
   "totals": {
-    "views": 73281,
+    "views": 74323,
     "watch_time_hours": 108.53,
-    "clips": 508
+    "clips": 509
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 45922,
+      "views": 46554,
       "clips": 129,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1838,
+      "views": 1883,
       "clips": 19,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8137,
+      "views": 8285,
       "clips": 66,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 8420,
+      "views": 8434,
       "clips": 152,
       "posts": 152,
       "url": "https://x.com/SandorH0",
@@ -41,7 +41,7 @@
         {
           "title": "I'm with Chamath: chip forecasts that assume a straight line keep getting beaten.",
           "url": "https://x.com/SandorH0/status/2135190696906662017",
-          "views": 298
+          "views": 300
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
@@ -56,7 +56,7 @@
       ]
     },
     "youtube_finance": {
-      "views": 779,
+      "views": 780,
       "clips": 29,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,28 +70,28 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2566,
+      "views": 2581,
       "clips": 28,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 835,
-      "clips": 21,
+      "views": 837,
+      "clips": 22,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 773,
+      "views": 775,
       "clips": 20,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 4003,
+      "views": 4186,
       "clips": 24,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
