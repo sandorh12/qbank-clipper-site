@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-23T19:06:19-05:00",
+  "updated_at": "2026-12-23T20:03:43-05:00",
   "totals": {
-    "views": 70310,
+    "views": 70438,
     "watch_time_hours": 104.07,
     "clips": 479
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 44382,
+      "views": 44408,
       "clips": 126,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1582,
+      "views": 1594,
       "clips": 16,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 8207,
+      "views": 8228,
       "clips": 149,
       "posts": 149,
       "url": "https://x.com/SandorH0",
@@ -31,12 +31,12 @@
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 408
+          "views": 409
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
           "url": "https://x.com/SandorH0/status/2129305233406722171",
-          "views": 307
+          "views": 308
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
@@ -49,14 +49,14 @@
           "views": 279
         },
         {
-          "title": "On @Timcast, @elonmusk says he's had 'superintelligence cyberpsychosis' about six times this year: even if you know it's coming, 'it's kind of like a punch i...",
-          "url": "https://x.com/SandorH0/status/2130075572156174549",
-          "views": 253
+          "title": "I'm with Chamath: chip forecasts that assume a straight line keep getting beaten.",
+          "url": "https://x.com/SandorH0/status/2135190696906662017",
+          "views": 254
         }
       ]
     },
     "youtube_finance": {
-      "views": 767,
+      "views": 773,
       "clips": 26,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,14 +70,14 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2346,
+      "views": 2347,
       "clips": 25,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 813,
+      "views": 814,
       "clips": 19,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
@@ -91,7 +91,7 @@
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 3408,
+      "views": 3469,
       "clips": 21,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
