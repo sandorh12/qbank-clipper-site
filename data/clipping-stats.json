@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-25T12:02:07-05:00",
+  "updated_at": "2026-12-25T13:07:44-05:00",
   "totals": {
-    "views": 76750,
+    "views": 77268,
     "watch_time_hours": 108.53,
-    "clips": 523
+    "clips": 527
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 48160,
-      "clips": 130,
+      "views": 48495,
+      "clips": 131,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 2003,
-      "clips": 20,
+      "views": 2015,
+      "clips": 21,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8534,
+      "views": 8640,
       "clips": 68,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 8542,
+      "views": 8556,
       "clips": 152,
       "posts": 152,
       "url": "https://x.com/SandorH0",
@@ -36,7 +36,7 @@
         {
           "title": "I'm with Chamath: chip forecasts that assume a straight line keep getting beaten.",
           "url": "https://x.com/SandorH0/status/2135190696906662017",
-          "views": 336
+          "views": 341
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
@@ -64,34 +64,34 @@
     },
     "youtube_tech": {
       "views": 9,
-      "clips": 21,
+      "clips": 22,
       "url": "https://www.youtube.com/@qbankclipzvilla",
       "label": "QBANK Clipz Villa",
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2669,
+      "views": 2679,
       "clips": 30,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 849,
+      "views": 852,
       "clips": 24,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 798,
-      "clips": 21,
+      "views": 833,
+      "clips": 22,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 4327,
+      "views": 4330,
       "clips": 26,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
