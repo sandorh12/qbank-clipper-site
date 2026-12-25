@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-24T21:06:44-05:00",
+  "updated_at": "2026-12-24T22:03:30-05:00",
   "totals": {
-    "views": 74862,
+    "views": 75317,
     "watch_time_hours": 108.53,
-    "clips": 511
+    "clips": 515
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 46957,
+      "views": 47202,
       "clips": 129,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1900,
-      "clips": 19,
+      "views": 1938,
+      "clips": 20,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8331,
-      "clips": 66,
+      "views": 8351,
+      "clips": 67,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 8438,
+      "views": 8447,
       "clips": 152,
       "posts": 152,
       "url": "https://x.com/SandorH0",
@@ -41,7 +41,7 @@
         {
           "title": "I'm with Chamath: chip forecasts that assume a straight line keep getting beaten.",
           "url": "https://x.com/SandorH0/status/2135190696906662017",
-          "views": 302
+          "views": 308
         },
         {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
@@ -77,21 +77,21 @@
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 839,
-      "clips": 22,
+      "views": 847,
+      "clips": 23,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 776,
-      "clips": 20,
+      "views": 780,
+      "clips": 21,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 4191,
+      "views": 4322,
       "clips": 25,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
