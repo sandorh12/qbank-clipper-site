@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-24T22:03:30-05:00",
+  "updated_at": "2026-12-25T06:59:54-05:00",
   "totals": {
-    "views": 75317,
+    "views": 75923,
     "watch_time_hours": 108.53,
-    "clips": 515
+    "clips": 517
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 47202,
+      "views": 47345,
       "clips": 129,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 1938,
+      "views": 2003,
       "clips": 20,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8351,
+      "views": 8534,
       "clips": 67,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 8447,
+      "views": 8506,
       "clips": 152,
       "posts": 152,
       "url": "https://x.com/SandorH0",
@@ -31,7 +31,12 @@
         {
           "title": "On @twistartups, @Jason's message to Washington on open-weight AI: \"Hands off my open source.\" Then: \"Don't believe any politician when they speak.\" I agree...",
           "url": "https://x.com/SandorH0/status/2132203497148067914",
-          "views": 414
+          "views": 418
+        },
+        {
+          "title": "I'm with Chamath: chip forecasts that assume a straight line keep getting beaten.",
+          "url": "https://x.com/SandorH0/status/2135190696906662017",
+          "views": 322
         },
         {
           "title": "On @theallinpod, @Jason asks if Bitcoin finally gets hacked and @chamath answers that the smart money is on \"when, not if.\" If AI keeps cracking math this fa...",
@@ -39,14 +44,9 @@
           "views": 308
         },
         {
-          "title": "I'm with Chamath: chip forecasts that assume a straight line keep getting beaten.",
-          "url": "https://x.com/SandorH0/status/2135190696906662017",
-          "views": 308
-        },
-        {
           "title": "In God Coded on @tabletmag, @elonmusk says Larry Page \"called me a speciesist for being pro-human.\" With Google holding \"almost all of the AI research talent...",
           "url": "https://x.com/SandorH0/status/2128625409998672095",
-          "views": 295
+          "views": 296
         },
         {
           "title": "Critics won't like this, but I'm with Jason: Elon's timelines keep turning real.",
@@ -56,21 +56,21 @@
       ]
     },
     "youtube_finance": {
-      "views": 782,
-      "clips": 29,
+      "views": 903,
+      "clips": 30,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
       "handle": "@qbankclipzfinance"
     },
     "youtube_tech": {
-      "views": 8,
-      "clips": 20,
+      "views": 9,
+      "clips": 21,
       "url": "https://www.youtube.com/@qbankclipzvilla",
       "label": "QBANK Clipz Villa",
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2640,
+      "views": 2657,
       "clips": 29,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
@@ -84,14 +84,14 @@
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 780,
+      "views": 792,
       "clips": 21,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 4322,
+      "views": 4327,
       "clips": 25,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
@@ -132,10 +132,10 @@
       "url": "https://www.youtube.com/shorts/BF2JYOHKnGA"
     },
     {
-      "title": "\"I'VE NEVER STOLEN A CAR\" - shroud 🎮",
+      "title": "\"WE NEED TO TEACH HER HOW TO FIGHT\" - N3on 🎮",
       "platform": "YouTube Shorts",
-      "views": 1392,
-      "url": "https://www.youtube.com/shorts/n3BI7Ykx8Gw"
+      "views": 1423,
+      "url": "https://www.youtube.com/shorts/AaBc52jGGpk"
     }
   ],
   "campaigns": [
