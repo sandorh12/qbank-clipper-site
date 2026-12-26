@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-26T17:04:59-05:00",
+  "updated_at": "2026-12-26T18:05:09-05:00",
   "totals": {
-    "views": 82475,
+    "views": 83122,
     "watch_time_hours": 122.7,
-    "clips": 570
+    "clips": 572
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 51408,
+      "views": 51404,
       "clips": 135,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 2348,
+      "views": 2385,
       "clips": 25,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8869,
+      "views": 8877,
       "clips": 72,
       "url": "https://www.instagram.com/qbankclipz/"
     },
@@ -56,7 +56,7 @@
       ]
     },
     "youtube_finance": {
-      "views": 1161,
+      "views": 1634,
       "clips": 35,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,29 +70,29 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2751,
-      "clips": 34,
+      "views": 2755,
+      "clips": 35,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 873,
+      "views": 884,
       "clips": 28,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 1252,
+      "views": 1368,
       "clips": 26,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 4725,
-      "clips": 30,
+      "views": 4727,
+      "clips": 31,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
       "handle": "@qbankclipzengineering"
@@ -134,7 +134,7 @@
     {
       "title": "\"WE NEED TO TEACH HER HOW TO FIGHT\" - N3on 🎮",
       "platform": "YouTube Shorts",
-      "views": 1480,
+      "views": 1479,
       "url": "https://www.youtube.com/shorts/AaBc52jGGpk"
     }
   ],
