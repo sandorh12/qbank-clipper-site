@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-26T09:03:58-05:00",
+  "updated_at": "2026-12-26T11:07:55-05:00",
   "totals": {
-    "views": 81549,
+    "views": 81758,
     "watch_time_hours": 115.73,
-    "clips": 552
+    "clips": 554
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 51205,
+      "views": 51323,
       "clips": 133,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 2286,
+      "views": 2289,
       "clips": 23,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
@@ -22,7 +22,7 @@
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 9013,
+      "views": 9014,
       "clips": 159,
       "posts": 159,
       "url": "https://x.com/SandorH0",
@@ -63,36 +63,36 @@
       "handle": "@qbankclipzfinance"
     },
     "youtube_tech": {
-      "views": 10,
+      "views": 19,
       "clips": 24,
       "url": "https://www.youtube.com/@qbankclipzvilla",
       "label": "QBANK Clipz Villa",
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2731,
-      "clips": 32,
+      "views": 2736,
+      "clips": 33,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 871,
+      "views": 872,
       "clips": 26,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 1134,
+      "views": 1139,
       "clips": 24,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 4600,
-      "clips": 28,
+      "views": 4667,
+      "clips": 29,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
       "handle": "@qbankclipzengineering"
