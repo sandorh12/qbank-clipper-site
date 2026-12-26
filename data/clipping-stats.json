@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-26T11:07:55-05:00",
+  "updated_at": "2026-12-26T12:02:37-05:00",
   "totals": {
-    "views": 81758,
+    "views": 81896,
     "watch_time_hours": 115.73,
-    "clips": 554
+    "clips": 558
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 51323,
-      "clips": 133,
+      "views": 51354,
+      "clips": 134,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 2289,
+      "views": 2290,
       "clips": 23,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8838,
-      "clips": 70,
+      "views": 8839,
+      "clips": 71,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 9014,
+      "views": 9064,
       "clips": 159,
       "posts": 159,
       "url": "https://x.com/SandorH0",
@@ -56,8 +56,8 @@
       ]
     },
     "youtube_finance": {
-      "views": 861,
-      "clips": 33,
+      "views": 863,
+      "clips": 34,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
       "handle": "@qbankclipzfinance"
@@ -70,28 +70,28 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2736,
+      "views": 2738,
       "clips": 33,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
       "handle": "@qbankclipzengineering"
     },
     "instagram_finance": {
-      "views": 872,
-      "clips": 26,
+      "views": 873,
+      "clips": 27,
       "url": "https://www.instagram.com/qbankclipzfinance/",
       "label": "QBANK Clipz Finance (Instagram)",
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 1139,
+      "views": 1140,
       "clips": 24,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 4667,
+      "views": 4716,
       "clips": 29,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
@@ -134,7 +134,7 @@
     {
       "title": "\"WE NEED TO TEACH HER HOW TO FIGHT\" - N3on 🎮",
       "platform": "YouTube Shorts",
-      "views": 1463,
+      "views": 1468,
       "url": "https://www.youtube.com/shorts/AaBc52jGGpk"
     }
   ],
