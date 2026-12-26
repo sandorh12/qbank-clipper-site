@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-26T13:59:03-05:00",
+  "updated_at": "2026-12-26T15:04:05-05:00",
   "totals": {
-    "views": 82081,
-    "watch_time_hours": 115.75,
+    "views": 82111,
+    "watch_time_hours": 122.7,
     "clips": 563
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 51387,
+      "views": 51389,
       "clips": 134,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 2319,
+      "views": 2331,
       "clips": 24,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8846,
+      "views": 8849,
       "clips": 71,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
-      "views": 9068,
+      "views": 9069,
       "clips": 159,
       "posts": 159,
       "url": "https://x.com/SandorH0",
@@ -56,7 +56,7 @@
       ]
     },
     "youtube_finance": {
-      "views": 862,
+      "views": 861,
       "clips": 34,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,7 +70,7 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2743,
+      "views": 2747,
       "clips": 34,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
@@ -84,14 +84,14 @@
       "handle": "@qbankclipzfinance"
     },
     "instagram_tech": {
-      "views": 1246,
+      "views": 1251,
       "clips": 25,
       "url": "https://www.instagram.com/qbankclipzvilla/",
       "label": "QBANK Clipz Villa (Instagram)",
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 4718,
+      "views": 4722,
       "clips": 30,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
@@ -134,7 +134,7 @@
     {
       "title": "\"WE NEED TO TEACH HER HOW TO FIGHT\" - N3on 🎮",
       "platform": "YouTube Shorts",
-      "views": 1478,
+      "views": 1480,
       "url": "https://www.youtube.com/shorts/AaBc52jGGpk"
     }
   ],
