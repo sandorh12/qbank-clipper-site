@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-26T19:06:58-05:00",
+  "updated_at": "2026-12-26T20:06:34-05:00",
   "totals": {
-    "views": 83249,
+    "views": 83413,
     "watch_time_hours": 122.7,
-    "clips": 572
+    "clips": 574
   },
   "platforms": {
     "youtube_shorts": {
-      "views": 51420,
-      "clips": 135,
+      "views": 51495,
+      "clips": 136,
       "url": "https://www.youtube.com/@qbankclipz"
     },
     "tiktok": {
-      "views": 2401,
+      "views": 2415,
       "clips": 25,
       "url": "https://www.tiktok.com/@qbankclipzvilla_"
     },
     "instagram_reels": {
-      "views": 8891,
-      "clips": 72,
+      "views": 8948,
+      "clips": 73,
       "url": "https://www.instagram.com/qbankclipz/"
     },
     "x": {
@@ -56,7 +56,7 @@
       ]
     },
     "youtube_finance": {
-      "views": 1633,
+      "views": 1638,
       "clips": 35,
       "url": "https://www.youtube.com/@qbankclipzfinance",
       "label": "QBANK Clipz Finance",
@@ -70,7 +70,7 @@
       "handle": "@qbankclipzvilla"
     },
     "youtube_engineering": {
-      "views": 2753,
+      "views": 2755,
       "clips": 35,
       "url": "https://www.youtube.com/@qbankclipzengineering",
       "label": "QBANK Clipz Engineering",
@@ -91,7 +91,7 @@
       "handle": "@qbankclipzvilla"
     },
     "instagram_engineering": {
-      "views": 4811,
+      "views": 4822,
       "clips": 31,
       "url": "https://www.instagram.com/qbankclipzengineering/",
       "label": "QBANK Clipz Engineering (Instagram)",
@@ -134,7 +134,7 @@
     {
       "title": "\"WE NEED TO TEACH HER HOW TO FIGHT\" - N3on 🎮",
       "platform": "YouTube Shorts",
-      "views": 1489,
+      "views": 1486,
       "url": "https://www.youtube.com/shorts/AaBc52jGGpk"
     }
   ],
